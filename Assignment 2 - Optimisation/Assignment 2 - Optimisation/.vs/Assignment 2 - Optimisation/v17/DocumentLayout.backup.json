@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UnityGames\\Assignment 2 - Optimisation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEA5235E-EECE-BFCF-5236-BB2AE4C79A39}|Assembly-CSharp.csproj|c:\\unitygames\\assignment 2 - optimisation\\assets\\scripts\\prophighlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEA5235E-EECE-BFCF-5236-BB2AE4C79A39}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\prophighlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropHighlight.cs",
+              "DocumentMoniker": "C:\\UnityGames\\Assignment 2 - Optimisation\\Assets\\Scripts\\PropHighlight.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PropHighlight.cs",
+              "ToolTip": "C:\\UnityGames\\Assignment 2 - Optimisation\\Assets\\Scripts\\PropHighlight.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PropHighlight.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:20:37.101Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

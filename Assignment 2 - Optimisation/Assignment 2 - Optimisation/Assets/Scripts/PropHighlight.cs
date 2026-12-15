@@ -3,7 +3,7 @@ using UnityEngine;
 // Highlights props when the player gets close to them.
 public class PropHighlight : MonoBehaviour
 {
-    public float highlightRange = 15f;
+    public float highlightRange = 15f; // how close the camera has to be
     public Color nearColour = new Color(1f, 0.85f, 0.6f);
     public Color farColour = Color.white;
 

@@ -330,3 +330,17 @@ Memory consumption went from 342.5 MB to 337.3 MB.
 Total: 8.049900 ms (FindLiveObjects: 0.716700 ms CreateObjectMapping: 1.344600 ms MarkObjects: 3.838200 ms  DeleteObjects: 2.149900 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7742.
+Memory consumption went from 340.6 MB to 338.0 MB.
+Total: 5.587700 ms (FindLiveObjects: 0.396200 ms CreateObjectMapping: 0.534000 ms MarkObjects: 4.158200 ms  DeleteObjects: 0.498700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

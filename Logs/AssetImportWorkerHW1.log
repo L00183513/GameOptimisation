@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-14T23:56:18Z
+Date: 2026-12-17T01:50:07Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Unity.exe
@@ -17,9 +17,9 @@ C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Advanced Games/GameOptimisation
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-63089
+56119
 -parentPid
-2344
+30416
 -analyticsCloudUserId
 5774069906600
 -analyticsLocalProjectId
@@ -34,7 +34,7 @@ hy/dr2e6vzQ/jEohCM/MHZFrOUM=
 LicenseClient-Ryan
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-fdb3037ac6206b34bbe29c47585a7838
+7d98ba769156f154c92623349c797917
 -job-worker-count
 11
 -background-job-worker-count
@@ -86,12 +86,12 @@ C:/Users/Ryan/OneDrive - Atlantic TU/Y4 S1/Advanced Games/GameOptimisation
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [18708]  Target information:
+Player connection [34748]  Target information:
 
-Player connection [18708]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 1089449919 [EditorId] 1089449919 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [34748]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 1612018713 [EditorId] 1612018713 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18708] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [18708] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [34748] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [34748] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -138,12 +138,12 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56132
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56336
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001584 seconds.
+Registered in 0.001621 seconds.
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -151,44 +151,44 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.418 seconds
-Domain Reload Profiling: 930ms
-	BeginReloadAssembly (113ms)
+- Finished resetting the current domain, in  0.445 seconds
+Domain Reload Profiling: 977ms
+	BeginReloadAssembly (105ms)
 	RebuildCommonClasses (4ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (61ms)
-	LoadAllAssembliesAndSetupDomain (322ms)
-		LoadAssemblies (108ms)
-		TypeCache.Refresh (177ms)
-			TypeCache.ScanAssembly (166ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (351ms)
+		LoadAssemblies (101ms)
+		TypeCache.Refresh (199ms)
+			TypeCache.ScanAssembly (187ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (419ms)
+	FinalizeReload (446ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (106ms)
-			ProcessInitializeOnLoadAttributes (45ms)
-			ProcessInitializeOnLoadMethodAttributes (129ms)
-	Serialization: 28ms
-		Read: 28ms, 3640360 bytes
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (47ms)
+			ProcessInitializeOnLoadMethodAttributes (133ms)
+	Serialization: 29ms
+		Read: 29ms, 3640360 bytes
 		Write: 0ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-14T23:56:20.5279023Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T01:50:09.3911133Z"
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.19.0'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
 [Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-1.19.0" at "2026-12-14T23:56:21.0982401Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 26256, path: "C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-1.19.0" at "2026-12-17T01:50:10.0216745Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 35716, path: "C:/Program Files/Unity/Hub/Editor/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              6e787661e6cb400db1a03dc94ad94590
-  Correlation Id:          09e5a00097d2b268b9f0313b4a5d7b04
-  External correlation Id: 4615692595170217992
+  Session Id:              74961da6153649978b24a71e6b6ce91f
+  Correlation Id:          8cbe6298fde2757a83ef98b82ed0fb1f
+  External correlation Id: 3853964656523887337
   Machine Id:              hy/dr2e6vzQ/jEohCM/MHZFrOUM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-1.19.0" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-1.19.0-notifications" at "2026-12-14T23:56:21.119509Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-1.19.0-notifications" at "2026-12-17T01:50:10.0443465Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -232,45 +232,36 @@ ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named im
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.367 seconds
-Domain Reload Profiling: 859ms
-	BeginReloadAssembly (191ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (32ms)
+- Finished resetting the current domain, in  0.397 seconds
+Domain Reload Profiling: 914ms
+	BeginReloadAssembly (200ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (34ms)
 	RebuildCommonClasses (8ms)
 	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (52ms)
-	LoadAllAssembliesAndSetupDomain (230ms)
-		LoadAssemblies (131ms)
-		TypeCache.Refresh (10ms)
-			TypeCache.ScanAssembly (4ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (240ms)
+		LoadAssemblies (138ms)
+		TypeCache.Refresh (13ms)
+			TypeCache.ScanAssembly (6ms)
 		AnalyzeDomain (3ms)
-	FinalizeReload (367ms)
+	FinalizeReload (397ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (82ms)
-			ProcessInitializeOnLoadAttributes (36ms)
-			ProcessInitializeOnLoadMethodAttributes (31ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-	Serialization: 75ms
-		Read: 44ms, 133575 bytes
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (39ms)
+			ProcessInitializeOnLoadMethodAttributes (33ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+	Serialization: 76ms
+		Read: 45ms, 133575 bytes
 		Write: 30ms, 134307 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 94 unused Assets / (35.9 KB). Loaded Objects now: 834.
-Memory consumption went from 196.1 MB to 196.1 MB.
-Total: 4.347700 ms (FindLiveObjects: 0.082500 ms CreateObjectMapping: 0.004800 ms MarkObjects: 4.136900 ms  DeleteObjects: 0.082500 ms)
+Unloading 94 unused Assets / (35.8 KB). Loaded Objects now: 834.
+Memory consumption went from 197.4 MB to 197.4 MB.
+Total: 4.374800 ms (FindLiveObjects: 0.098200 ms CreateObjectMapping: 0.005100 ms MarkObjects: 4.119000 ms  DeleteObjects: 0.100200 ms)
 
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 834.
-Memory consumption went from 196.0 MB to 196.0 MB.
-Total: 3.872700 ms (FindLiveObjects: 0.080900 ms CreateObjectMapping: 0.005000 ms MarkObjects: 3.744400 ms  DeleteObjects: 0.002600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

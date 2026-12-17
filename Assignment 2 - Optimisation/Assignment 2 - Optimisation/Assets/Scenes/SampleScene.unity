@@ -8,8 +8,8 @@ OcclusionCullingSettings:
     smallestOccluder: 5
     smallestHole: 0.25
     backfaceThreshold: 100
-  m_SceneGUID: 00000000000000000000000000000000
-  m_OcclusionCullingData: {fileID: 0}
+  m_SceneGUID: 99c9720ab356a0642a771bea13969a05
+  m_OcclusionCullingData: {fileID: 36300000, guid: 66be66f8a08e50946a122a01262f830b, type: 2}
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
@@ -109182,6 +109182,7 @@ MonoBehaviour:
   spawnRadius: 30
   dropHeight: 15
   itemLifetime: 5
+  poolSize: 100
 --- !u!1001 &1547264318
 PrefabInstance:
   m_ObjectHideFlags: 0

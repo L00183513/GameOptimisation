@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T18:44:46.2040365Z"
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T20:12:16.7065017Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-17T18:44:46Z
+Date: 2026-12-17T20:12:16Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
@@ -21,7 +21,7 @@ LicenseClient-Ryan
 -hubSessionId
 62b89958-2c2c-40cf-b1a7-e05fb22732ea
 -accessToken
-iSON6gUyhltJFRC1OyGOmEO6C9fHNQsgJhbqPLVxxUI005f
+EsgjBgPWnNZkI_rfYfmNXWTAUWj0dx8i7RpNqhy4wPg005f
 Successfully changed project path to: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
 C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -61,16 +61,16 @@ C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Opt
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [396]  Target information:
+Player connection [41100]  Target information:
 
-Player connection [396]  * "[IP] 192.168.1.14 [Port] 55504 [Flags] 2 [Guid] 1473316865 [EditorId] 1473316865 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [41100]  * "[IP] 192.168.1.14 [Port] 55504 [Flags] 2 [Guid] 3282962784 [EditorId] 3282962784 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [396] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [396] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [41100] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [41100] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-41832" after 0.2 seconds.
+[Package Manager] Connected to IPC stream "Upm-39008" after 0.2 seconds.
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
@@ -78,23 +78,23 @@ Input System module state changed to: Initialized.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
 [Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
 [Licensing::IpcConnector] Channel LicenseClient-Ryan-6000.5.9 doesn't exist
-[Licensing::Module] Successfully launched the LicensingClient (PId: 38972)
+[Licensing::Module] Successfully launched the LicensingClient (PId: 30848)
 Starting IPC server.
 Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Ryan-6000.5.9, press Ctrl-C to exit.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T18:44:47.0696454Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 38972, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T20:12:17.5521533Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30848, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              95482ac6aa6a4bd6b3897b30a9fb832d
-  Correlation Id:          9d5d43f88659e618b53d9940c5b90b37
-  External correlation Id: 7934299075393504668
+  Session Id:              b6131c9666bd41d39262a56eb662fbac
+  Correlation Id:          1d81a6a8a8f86cb2569d814d3805a723
+  External correlation Id: 6675685844629841175
   Machine Id:              hy/dr2e6vzQ/jEohCM/MHZFrOUM=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.24s, validation: 0.11s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T18:44:47.1889292Z"
-[Licensing::Module] Connected to LicensingClient (PId: 38972, launch time: 0.00, total connection time: 0.36s)
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.25s, validation: 0.09s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T20:12:17.6461908Z"
+[Licensing::Module] Connected to LicensingClient (PId: 30848, launch time: 0.00, total connection time: 0.34s)
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token iSON6gUyhl...
+[Licensing::Module] Successfully updated the access token EsgjBgPWnN...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 5774069906600-UnityPersXXXX
@@ -103,7 +103,7 @@ Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Ryan-6000.5.9, pr
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 1.02s
+[Licensing::Module] Licensing Background thread has ended after 0.97s
 [Licensing::Module] Licensing is initialized (took 0.66s).
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
@@ -113,7 +113,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Artifact Garbage Collection - Removed 6 unused hashed content files
+Artifact Garbage Collection - Removed 1 unused hashed content files
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
@@ -138,35 +138,35 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56832
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56008
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001769 seconds.
+Registered in 0.001787 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.396 seconds
-Domain Reload Profiling: 793ms
-	BeginReloadAssembly (111ms)
-		CreateAndSetChildDomain (15ms)
+- Finished resetting the current domain, in  0.384 seconds
+Domain Reload Profiling: 751ms
+	BeginReloadAssembly (99ms)
+		CreateAndSetChildDomain (8ms)
 	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (55ms)
-	LoadAllAssembliesAndSetupDomain (215ms)
-		LoadAssemblies (93ms)
-		AnalyzeDomain (158ms)
-			TypeCache.Refresh (157ms)
-				TypeCache.ScanAssembly (145ms)
-	FinalizeReload (397ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (201ms)
+		LoadAssemblies (89ms)
+		AnalyzeDomain (145ms)
+			TypeCache.Refresh (144ms)
+				TypeCache.ScanAssembly (133ms)
+	FinalizeReload (385ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (67ms)
-			ProcessInitializeOnLoadAttributes (74ms)
-			ProcessInitializeOnLoadMethodAttributes (199ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (72ms)
+			ProcessInitializeOnLoadMethodAttributes (191ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -249,7 +249,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 28.0532ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 20.5592ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
@@ -267,11 +267,11 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 231.1751ms
-ExitCode: 0 Duration: 0s490ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 232.1689ms
+ExitCode: 0 Duration: 0s487ms
 [745/947    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
 *** Tundra build success (0.46 seconds), 1 items updated, 947 evaluated
-AssetDatabase: script compilation time: 0.815911s
+AssetDatabase: script compilation time: 0.792093s
 Begin MonoManager ReloadAssembly
 DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
@@ -284,31 +284,40 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Pro
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <f61864b98d514a7796d400c6975fc870>:0 
 
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 2.11 ms, found 4 plugins.
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.466 seconds
-Domain Reload Profiling: 3212ms
-	BeginReloadAssembly (302ms)
-		DisableScriptedObjects (32ms)
-		CreateAndSetChildDomain (155ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (49ms)
-	LoadAllAssembliesAndSetupDomain (376ms)
-		LoadAssemblies (168ms)
-		AnalyzeDomain (192ms)
+- Finished resetting the current domain, in  2.437 seconds
+Domain Reload Profiling: 3172ms
+	BeginReloadAssembly (300ms)
+		DisableScriptedObjects (20ms)
+		CreateAndSetChildDomain (168ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (369ms)
+		LoadAssemblies (162ms)
+		AnalyzeDomain (189ms)
 			TypeCache.Refresh (118ms)
-				TypeCache.ScanAssembly (110ms)
-			BuildScriptInfoCaches (67ms)
+				TypeCache.ScanAssembly (109ms)
+			BuildScriptInfoCaches (65ms)
 			ResolveRequiredComponents (5ms)
-	FinalizeReload (2467ms)
+	FinalizeReload (2437ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (1959ms)
-			ProcessInitializeOnLoadMethodAttributes (173ms)
+			BeforeProcessingInitializeOnLoad (57ms)
+			ProcessInitializeOnLoadAttributes (1953ms)
+			ProcessInitializeOnLoadMethodAttributes (158ms)
 			AfterProcessingInitializeOnLoad (6ms)
 		AwakeInstancesAfterBackupRestoration (21ms)
+Importing 'GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab' with importer (PrefabImporter)
+Imported 'GUID: 21c260b7e07b9054fbb816bc944be079' -> (Import Result ID: '2ccd337aaca5c94f02c15ffd3b99c80a') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=7a5f0040bbe0c3604fbf59d01e09584d DependenciesID=d69633c8c5a10a19e7bfdde077dcddae StaticDependenciesID=ed2b43a3c1c29500e52f133757d31a49 
+Importing 'GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab' with importer (PrefabImporter)
+Imported 'GUID: 19038c810d8f90f41be693e741d27dab' -> (Import Result ID: 'ed4a9c61a304451cab59179afc976bf7') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=de12c07ed69dc3cdf9c131ebb35251fa DependenciesID=23d5a7dc90174e546deb3bd163e252df StaticDependenciesID=4b4833aa1e8735eec64e5dfc22054212 
+Importing 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab' with importer (PrefabImporter)
+Imported 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf' -> (Import Result ID: '2b6494b42748b4f5ed2b8f4a2181e7ca') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=266e73dd3a0edca0f3bbfcdf01e0b575 DependenciesID=50ee71925fbba986bde18e16cfc59d61 StaticDependenciesID=a24be5fd4c7acb560d8e393316fe1775 
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: 'a81abffc97cfe0fbd26f32318abb2f9d') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=3b6e6fc2627532e153e6a62fbbaca158 DependenciesID=11f35681c24c8deab5b1d3b7c850ed26 StaticDependenciesID=2803e25f9d38af1410bbb31001db5149 
+Importing 'GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab' with importer (PrefabImporter)
+Imported 'GUID: af11ffc6d3728d04f8f229c2ad869ae5' -> (Import Result ID: '73c3e886fd5a65e991bf28edb0404826') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7e7b0356e212884ab01693f3a55d2b2c DependenciesID=29ab93e315086b73b9928fdff3e932e5 StaticDependenciesID=95001012de01f64317135991a4b79483 
 Starting new worker id: 0 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW0.log
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
@@ -333,66 +342,94 @@ UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],
 
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
+Refreshing native plugins compatible for Editor in 3.08 ms, found 4 plugins.
 
-Asset Pipeline Refresh (id=d3d2be475a976b549a7695214c1fbb9f): Total: 4.696 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=2409dccf627d1af439ec5af3abf6f17a): Total: 4.745 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=2919 ms
-		Asset DB Callback time: managed=83 ms, native=20 ms
-		Scripting: domain reloads=1, domain reload time=799 ms, compile time=818 ms, other=54 ms
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=2897 ms
+		Asset DB Callback time: managed=183 ms, native=24 ms
+		Scripting: domain reloads=1, domain reload time=788 ms, compile time=794 ms, other=54 ms
 		Project Asset Count: scripts=1401, non-scripts=2811
-		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Asset File Changes: new=0, changed=5, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 22.166ms
-	ApplyChangesToAssetFolders: 0.694ms
-	Scan: 133.879ms
-	Collect global state as custom dependencies: 14.659ms
-	CategorizeScriptCompilationAssets: 36.837ms
-	ProcessAssetsWithTransientArtifactChanges: 60.846ms
-	CategorizeAssets: 39.050ms
-	CompileScripts: 817.582ms
-	ImportOutOfDateAssets: 2522.198ms (2482.014ms without children)
-		UnloadImportedAssets: 0.791ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.461ms
-		ImportSchedulerStart: 38.887ms
-	PostProcessAllAssets: 84.010ms
-		MonoPostProcessAllAssets: 83.937ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.025ms
-			SyncVS.PostprocessSyncProject 19.657ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.508ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 2.964ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.304ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.702ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.458ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.320ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.276ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.245ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.213ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.172ms
-	UnloadStreamsBegin: 2.618ms
-	PersistCurrentRevisions: 0.077ms
-	GenerateScriptTypeHashes: 1.173ms
-	GenerateScriptTypeSerializationHashes: 2.368ms
-	Untracked: 955.877ms
+	InvokePackagesCallback: 19.520ms
+	ApplyChangesToAssetFolders: 0.690ms
+	Scan: 124.674ms
+	Collect global state as custom dependencies: 14.707ms
+	OnSourceAssetsModified: 0.542ms
+	CategorizeScriptCompilationAssets: 35.512ms
+	ProcessAssetsWithTransientArtifactChanges: 60.700ms
+	CategorizeAssets: 42.021ms
+	CompileScripts: 793.920ms
+	ImportOutOfDateAssets: 2514.070ms (2454.133ms without children)
+		ImportManagerImport: 24.107ms (1.914ms without children)
+		UnloadImportedAssets: 0.732ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.621ms
+		ImportSchedulerStart: 34.435ms
+	PostProcessAllAssets: 185.513ms
+		VCAutoAddAssetPostprocess 1.162ms
+		XRBuildSystem.XRAssetImported 0.595ms
+		MonoPostProcessAllAssets: 183.174ms
+			AssetPostprocessor.OnPostprocessAllAssets 109.420ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 13.437ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.607ms
+			SyncVS.PostprocessSyncProject 9.512ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.387ms
+			AssetChangedListener.OnPostprocessAllAssets 4.126ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.621ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.476ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.456ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.049ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.735ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.719ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.655ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.505ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.354ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.347ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.335ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.284ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.284ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.276ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.263ms
+			PostProcessor.OnPostprocessAllAssets 0.259ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.250ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.244ms
+			AssetEvents.OnPostprocessAllAssets 0.206ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.193ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.159ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.136ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.136ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.127ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.111ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.092ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.087ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.063ms
+	PostAssetChangesProfiler: 4.863ms
+	UnloadStreamsBegin: 2.506ms
+	PersistCurrentRevisions: 0.170ms
+	GenerateScriptTypeHashes: 1.256ms
+	GenerateScriptTypeSerializationHashes: 2.511ms
+	Untracked: 940.633ms
 
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Scanning for USB devices : 27.459ms
+Scanning for USB devices : 25.802ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Assignment 2 - Optimisation
 Unloading 34 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/SampleScene.unity'
-	Deserialize:            101.501 ms
-	Integration:            455.932 ms
-	Integration of assets:  4.226 ms
-	Thread Wait Time:       0.083 ms
-	Total Operation Time:   561.742 ms
-Unloading 6729 unused Assets / (7.5 MB). Loaded Objects now: 35090.
-Memory consumption went from 0.50 GB to 508.1 MB.
-Total: 22.155400 ms (FindLiveObjects: 4.013600 ms CreateObjectMapping: 2.703100 ms MarkObjects: 7.783100 ms  DeleteObjects: 7.653100 ms)
+	Deserialize:            129.543 ms
+	Integration:            423.010 ms
+	Integration of assets:  3.418 ms
+	Thread Wait Time:       -0.002 ms
+	Total Operation Time:   555.969 ms
+Unloading 6731 unused Assets / (7.3 MB). Loaded Objects now: 35090.
+Memory consumption went from 0.51 GB to 0.50 GB.
+Total: 19.429200 ms (FindLiveObjects: 4.015000 ms CreateObjectMapping: 2.923100 ms MarkObjects: 6.951300 ms  DeleteObjects: 5.536400 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 Worker ready: AssetImportWorkerHW0 0
@@ -402,18 +439,18 @@ Worker ready: AssetImportWorkerHW0 0
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 9.391 seconds
-	Project init time: 				7.654 seconds
+[Project] Loading completed in 9.287 seconds
+	Project init time: 				7.744 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.831 seconds
-		Asset Database init time: 		0.219 seconds
+		Package Manager init time: 		0.825 seconds
+		Asset Database init time: 		0.175 seconds
 		Global illumination init time: 	0.002 seconds
-		Assemblies load time: 			0.832 seconds
-		Unity extensions init time: 	0.027 seconds
-		Asset Database refresh time: 	4.696 seconds
-	Scene opening time: 			1.559 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797533095586,"processId":41832,"projectLoad":9.391003999999999,"projectInit":7.6535034,"templateInit":0.0,"packageManagerInit":0.8307315,"assetDatabaseInit":0.2193447,"globalIlluminationInit":0.002214,"assembliesLoad":0.8315692,"unityExtensionsInit":0.027414,"assetDatabaseRefresh":4.6962099,"sceneOpening":1.5585838}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797533095586,"processId":41832,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+		Assemblies load time: 			0.792 seconds
+		Unity extensions init time: 	0.017 seconds
+		Asset Database refresh time: 	4.745 seconds
+	Scene opening time: 			1.404 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797538345985,"processId":39008,"projectLoad":9.286771400000001,"projectInit":7.7441731,"templateInit":0.0,"packageManagerInit":0.824666,"assetDatabaseInit":0.1749702,"globalIlluminationInit":0.0018373,"assembliesLoad":0.7916497,"unityExtensionsInit":0.0174952,"assetDatabaseRefresh":4.7454874,"sceneOpening":1.403596}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797538345985,"processId":39008,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -455,208 +492,83 @@ UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
 
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
-Asset Pipeline Refresh (id=47e639773b4d43c46bea4bf36fa9117c): Total: 0.083 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Request Asset Garbage Collect because used heap size increased from 508.3 MB to 0.96 GB, exceeding the threshold of 256.0 MB.
+Starting new worker id: 1 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW1.log
+Asset Pipeline Refresh (id=67192703cb29798488c18bdf8275f2f1): Total: 0.085 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Request Asset Garbage Collect because used heap size increased from 0.50 GB to 1.01 GB, exceeding the threshold of 256.0 MB.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (4.7 KB). Loaded Objects now: 36211.
-Memory consumption went from 0.95 GB to 0.95 GB.
-Total: 16.009500 ms (FindLiveObjects: 2.989800 ms CreateObjectMapping: 1.730400 ms MarkObjects: 11.203100 ms  DeleteObjects: 0.085300 ms)
+Unloading 80 unused Assets / (17.1 MB). Loaded Objects now: 36236.
+Memory consumption went from 1.00 GB to 0.99 GB.
+Total: 20.245900 ms (FindLiveObjects: 3.100900 ms CreateObjectMapping: 1.678600 ms MarkObjects: 11.740800 ms  DeleteObjects: 3.725000 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
-Created GICache directory at C:/Users/Ryan/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.015s, timestamps: [10.436 - 10.451]
+[Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "iSON6gUy"... (expires: 2026-12-17T20:06:32Z)
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=4e16074f7f0b9cf43a80f3cee0216d47): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Starting new worker id: 1 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW1.log
+[Licensing::Module] Successfully updated access token: "EsgjBgPW"... (expires: 2026-12-17T22:06:07Z)
+Created GICache directory at C:/Users/Ryan/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.016s, timestamps: [10.479 - 10.494]
+Starting new worker id: 2 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW2.log
 Project ID request failed, Reason: The requested URL returned error: 403 (403).
 Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/5d5d65c1-c81c-472d-bb66-aeba4b8d1a39", HTTP error code 403
-.[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8021768b7ef726f4999b8ac05c91cc16') in 0.1628108 seconds
-[Licensing::Client] Successfully resolved entitlement details
+.[Worker0] Imported GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab - Importer: PreviewImporter -> (ImportResultId: '44e15f7603ae8ce2fdfaa0ed77e2da0b') in 0.4383198 seconds
+[Worker0] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter -> (ImportResultId: '8668d10e5f00c553a214ca6e1d7da7d1') in 0.0267195 seconds
+[Worker0] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter -> (ImportResultId: 'f41139b284d4d8552cc54df06edfd50d') in 0.0242783 seconds
+[Worker0] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter -> (ImportResultId: 'ca740ef198c0f895380a170ddfa9983c') in 0.024126 seconds
+[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter -> (ImportResultId: '5483797a2b6af2b9a615aea751f98b06') in 0.02452 seconds
 Worker ready: AssetImportWorkerHW1 1
-Request Asset Garbage Collect because used heap size increased from 0.95 GB to 1.20 GB, exceeding the threshold of 256.0 MB.
-Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 93 unused Assets / (17.1 MB). Loaded Objects now: 36252.
-Memory consumption went from 1.20 GB to 1.19 GB.
-Total: 20.040500 ms (FindLiveObjects: 2.619200 ms CreateObjectMapping: 1.255800 ms MarkObjects: 12.093500 ms  DeleteObjects: 4.071300 ms)
-
-Asset Pipeline Refresh (id=428b5265ceea51540a8d62831db7a566): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-TrimDiskCacheJob: Current cache size 991mb
-Asset Pipeline Refresh (id=37d917c9d4d21c341a8a3e3c73dfb01c): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Starting new worker id: 2 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW2.log
-Starting new worker id: 3 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW3.log
-[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter -> (ImportResultId: '5483797a2b6af2b9a615aea751f98b06') in 0.426225 seconds
-[Worker1] Imported GUID: 3751e89b3d716604c8a314af900f88a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Mug 2.prefab - Importer: PreviewImporter -> (ImportResultId: '64814c0695937cd98cef96a5fd13d78c') in 0.4145545 seconds
-[Worker0] Imported GUID: b6fbaeccd19f21c40889e95f3a89ebb4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_1.prefab - Importer: PreviewImporter -> (ImportResultId: '8e64291b88246e3e6cf19e6c65969385') in 0.0259007 seconds
-[Worker1] Imported GUID: 493642c9e96b1684eb9ff0f3ebf451e6 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_3.prefab - Importer: PreviewImporter -> (ImportResultId: 'c826540b595de90c23f6f27e6422c04a') in 0.1041493 seconds
-[Worker0] Imported GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab - Importer: PreviewImporter -> (ImportResultId: '44e15f7603ae8ce2fdfaa0ed77e2da0b') in 0.1338791 seconds
-[Worker1] Imported GUID: b863e7e226b08604087a1f371eb22fe3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Palette.prefab - Importer: PreviewImporter -> (ImportResultId: '3d1eafd6ecc908e0c266305302bb45e3') in 0.0656857 seconds
-[Worker0] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter -> (ImportResultId: '8668d10e5f00c553a214ca6e1d7da7d1') in 0.0228154 seconds
-[Worker1] Imported GUID: d38ae352f7fbf4f4e9507b4e9a34b7c8 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_01.prefab - Importer: PreviewImporter -> (ImportResultId: 'bb1f29b4887884595a6c6e7b9918ceb8') in 0.0224309 seconds
-[Worker0] Imported GUID: f51e96ef4b172374981b5a6f01ac58aa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_4.prefab - Importer: PreviewImporter -> (ImportResultId: '7e87e73044485aba95f7b409c6384c38') in 0.021196 seconds
-[Worker1] Imported GUID: 174eb8fb8004e0748915af6493a61169 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_02.prefab - Importer: PreviewImporter -> (ImportResultId: '99711e04f9f014ab49f95fce112f6546') in 0.0223686 seconds
-[Worker0] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter -> (ImportResultId: 'f41139b284d4d8552cc54df06edfd50d') in 0.0212179 seconds
-[Worker1] Imported GUID: 491def948aa65fc4fbdff5dff6a9fbe7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Rope.prefab - Importer: PreviewImporter -> (ImportResultId: '128c41de8de3dc8ec7c1665ad04dc7d6') in 0.018841 seconds
-[Worker0] Imported GUID: dcdc9ed1a56113a44baec140c1279ddc - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Pot.prefab - Importer: PreviewImporter -> (ImportResultId: 'c2fa23474179e80304e66f0389889255') in 0.0225041 seconds
-[Worker0] Imported GUID: 38cb6faedc67b15499900d6713bdc3f5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_2.prefab - Importer: PreviewImporter -> (ImportResultId: '9424338f96e970be67eddee77fba3410') in 0.0531374 seconds
-[Worker1] Imported GUID: 07eee3fc62653064fb619d72c1268219 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Tent.prefab - Importer: PreviewImporter -> (ImportResultId: 'fba735f6f8e69d457f3281198457341d') in 0.0706358 seconds
-[Worker0] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter -> (ImportResultId: 'ca740ef198c0f895380a170ddfa9983c') in 0.0235677 seconds
-[Worker0] Imported GUID: d0878b909227cbd41b216a13a743e541 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay_Mug.prefab - Importer: PreviewImporter -> (ImportResultId: 'add251a5b3cb7cd4c65d8dde3dc327f8') in 0.0220577 seconds
-[Worker1] Imported GUID: 85d875ab1f56a9d43aee68988831d0a9 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Handcart.prefab - Importer: PreviewImporter -> (ImportResultId: '87e763c833c620a220870e2062961684') in 0.0538056 seconds
-[Worker0] Imported GUID: b2e08358eb70e1b418813a009e4d7bfa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_03.prefab - Importer: PreviewImporter -> (ImportResultId: '36a934b92c1a0a326c22532e6c43c8a8') in 0.0247758 seconds
-[Worker1] Imported GUID: e4bc84c34ccfc594c9a783850bc943d8 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Old_Table.prefab - Importer: PreviewImporter -> (ImportResultId: '663a91b055121d8675ccdc2289a6a137') in 0.0296087 seconds
 Worker ready: AssetImportWorkerHW2 2
-Worker ready: AssetImportWorkerHW3 3
-Asset Pipeline Refresh (id=4f78137e89fbb3e4595ea20c3df538f2): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=e2ece71ff39fcea4db3157b42df00e08): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Loaded scene 'Library/Unused/16fd03b005554cd46acfeb12b391eea8'
-	Deserialize:            0.263 ms
-	Integration:            0.251 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.528 ms
-Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 26 unused Assets / (72.7 KB). Loaded Objects now: 36321.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 17.180700 ms (FindLiveObjects: 3.105000 ms CreateObjectMapping: 1.488900 ms MarkObjects: 12.481900 ms  DeleteObjects: 0.103600 ms)
-
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 991mb
+Asset Pipeline Refresh (id=5a999d013dfaa7c4381efad823c85ac9): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[Worker2] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b26264ca448071629d1fbbbcca0db0cf') in 0.0817941 seconds
+[Worker1] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'efe56679af066027a90bdd766f680ad4') in 0.0825845 seconds
+[Worker2] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9eb765eccba1dbfeafc62805ebc7bea2') in 0.0281523 seconds
+[Worker1] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '303ced547e2a88a866fb86635ea6fe1f') in 0.0282899 seconds
+Starting new worker id: 3 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW3.log
 Starting new worker id: 4 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW4.log
-Starting new worker id: 5 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW5.log
-[Worker3] Imported GUID: 41d39e4b8c071444b9dc05f42f2104db - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Barrel_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '98fb1f6f051472a9d29774ba05477e09') in 0.7946713 seconds
-[Worker2] Imported GUID: 23c3aad83010a244ab85df66aceb5965 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Wooden_Bucket_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'a51166afee954ef1454b1087d4b9aa22') in 0.81492 seconds
-[Worker3] Imported GUID: c9e8e2f4abba1774a9387a532afd30ed - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Folding_Ladder_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'bd481d87948182a99ef11709ad043532') in 0.0285695 seconds
-[Worker2] Imported GUID: 05c72ef472f3da347a9198cb5b1bfb23 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_02_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '3ee475c581922de9cee01db6505c28a5') in 0.0262839 seconds
-[Worker2] Imported GUID: 90041e2202281e94aa7e9240b3447b08 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Wooden_Box_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '4877bcd9651f70bad22558f26408fe0d') in 0.1703506 seconds
-[Worker3] Imported GUID: fdd42d20d506d8848916f3c263e469e2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_2_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'e3562cafe87c0a19b2da5d062a419334') in 0.1775595 seconds
-[Worker2] Imported GUID: c92291b1ab594a341a67fe8713bffd4e - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Pot_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '4929e76d42f3d5aad9d32fdad88155dc') in 0.0259237 seconds
-[Worker3] Imported GUID: 4cb05d005d5844a43a910ba66e700013 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Rope_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '14e1546862ed05822251ace0c79f3aa7') in 0.0261319 seconds
-[Worker2] Imported GUID: 06cca3c8867f6fa4b89c18b8a2c0b34c - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_3_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'ba5324e448a7e7ecf65acca20d18bd64') in 0.0172018 seconds
-[Worker3] Imported GUID: a7d3c874c48d64544a75ccf8bccab4f3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/HandCart_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'ccb9ab66dc96fac3fe67ed55183db941') in 0.0178701 seconds
-[Worker2] Imported GUID: f4c8c3989d147bc48a84165ad17c4c1a - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Old_Table_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '72455016da0ddfa8731977ddc075edc8') in 0.0230819 seconds
-[Worker3] Imported GUID: 88ada9a90902eca42842635a38dc02c0 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Palette_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '87edec9d4e6c94a364b3eae7cdde0570') in 0.0189131 seconds
-[Worker2] Imported GUID: 2da9fbe6dbe79d34c85374c1f8685613 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Mug_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '9b31a365c3aef12ef86709fbe5775623') in 0.0208755 seconds
-[Worker3] Imported GUID: d4a4993d1d8dbfa42b42e9faaf029afa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_4_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '2588d0f5c6a506f654177a5c29e4a6b1') in 0.0187537 seconds
-[Worker2] Imported GUID: 019b8aa85b4321649997a9bd5da414d3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Tent_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'd3e3f77becc5b9142b9bbebd002cd138') in 0.0201397 seconds
-[Worker3] Imported GUID: 0d39787853f0bb948addf4b832cf0618 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Mug_2_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '18019c3800d095a53dc2006841bc93bf') in 0.0201144 seconds
-[Worker2] Imported GUID: bcc8ac0678bfde84b9b6c35d163ae6fd - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '938a510e4d4f29f2f4621a49e1a27ba7') in 0.0287856 seconds
-[Worker3] Imported GUID: 2b03700f36565ab42892166da5bdcc8e - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_1_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'f9d18f855b845f2ec824672f079b6cd7') in 0.033808 seconds
-[Worker3] Imported GUID: 869e70dec4a0d434b861b8ff83fa2ffe - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_03_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '3bc5f8a5c61a38e83cb7b738deb0129d') in 0.0458571 seconds
-[Worker2] Imported GUID: 2246e06ca668c5247b1383096585a183 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_5_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '598792c8b838dc7eca1790524a527620') in 0.0513261 seconds
-Worker ready: AssetImportWorkerHW5 5
+[Worker1] Imported GUID: 6102280965df2914a97d36297260c209 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Clay Mug 2.fbx - Importer: PreviewImporter -> (ImportResultId: 'be65d522f14ccdd71273b139ebfe6f98') in 0.419895 seconds
+[Worker2] Imported GUID: d0897c7ba73f00445a3797fd4e99b754 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Barrel 01.fbx - Importer: PreviewImporter -> (ImportResultId: '52efa819ffbae93fe2c06d341d98c62f') in 0.4451206 seconds
+[Worker1] Imported GUID: 45790bbdffab3ef49861ecd1a1599bce - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Crate_01.fbx - Importer: PreviewImporter -> (ImportResultId: 'a97479cef2c45eeca900b593e8a754f9') in 0.3491116 seconds
+[Worker2] Imported GUID: 28de97a77200d064fad3093642fb67ac - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Vase_3.fbx - Importer: PreviewImporter -> (ImportResultId: 'f3c450cdf5867f5d646c9c4593cb6606') in 0.4247269 seconds
+[Worker2] Imported GUID: 937831735aa0c694aa167761397ee6a8 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Rope.fbx - Importer: PreviewImporter -> (ImportResultId: 'e33a29975b78ab4f801d7c224e292acc') in 0.0513068 seconds
+[Worker1] Imported GUID: 7695e720b8d5e8546976d930221f0e9f - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Folding_Ladder.fbx - Importer: PreviewImporter -> (ImportResultId: 'baa8f0172174f2408c3b244626406769') in 0.2121084 seconds
+[Worker1] Imported GUID: bc0a5b22ff5481e4aace46191734412a - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Old_Table.fbx - Importer: PreviewImporter -> (ImportResultId: 'fdc06aaee335e624d9a7c0bd5afe34d3') in 0.4675191 seconds
+[Worker1] Imported GUID: f8599bdb2b22a384cb13eb0a268195dd - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Crate_03.fbx - Importer: PreviewImporter -> (ImportResultId: '18ee085b447cd566c3f90d2e15906868') in 0.1692455 seconds
+[Worker2] Imported GUID: f839e44b8ba3d3e498d68d94a48d73f4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Wooden_Bucket_1.fbx - Importer: PreviewImporter -> (ImportResultId: 'a469dc1fcd23898132344969d453e7c8') in 0.7719633 seconds
+[Worker1] Imported GUID: a68c23f7b229f6245a437896168c2529 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Wooden Box 01.fbx - Importer: PreviewImporter -> (ImportResultId: '1a11d35c3257c6c8ecafd8a895ad83fa') in 0.0872007 seconds
+[Worker1] Imported GUID: 97dc6acf831afa145824bb38c00f0675 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Palette.fbx - Importer: PreviewImporter -> (ImportResultId: 'c3189839dfc830b73ce78071bdfdaf5f') in 0.0938541 seconds
+[Worker2] Imported GUID: 42a8a85559e7464429641710c8cb9097 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Vase_2.fbx - Importer: PreviewImporter -> (ImportResultId: 'a63f022c8e9017072bb6431f2c951f84') in 0.1228618 seconds
+[Worker1] Imported GUID: 1331379fa0e12cf459401809f5235cbc - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Clay Pot.fbx - Importer: PreviewImporter -> (ImportResultId: 'c3b015c542f06914654a850eb32cc415') in 0.1324482 seconds
+[Worker1] Imported GUID: 4b2a8f20b267f6546a1fff4a8752b94b - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Crate_02.fbx - Importer: PreviewImporter -> (ImportResultId: '51e79dd5892cc937afbebaec491bc590') in 0.0755982 seconds
+[Worker2] Imported GUID: 117029f277950d3408b4ce65154e5dec - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Tent.fbx - Importer: PreviewImporter -> (ImportResultId: 'eaae692829f038c1e353addd07162639') in 0.2084185 seconds
+[Worker1] Imported GUID: 501f0619b483b30439d4e3a125810860 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Vase_1.fbx - Importer: PreviewImporter -> (ImportResultId: 'c6adc4000ff8dc37e7a6b5dd8075c056') in 0.2859222 seconds
+[Worker1] Imported GUID: 3f1f37ed1b9009c4da9023e651e279a1 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Clay_Mug.fbx - Importer: PreviewImporter -> (ImportResultId: 'd44b9d80a0e601b8d4baaf19bbea49e4') in 0.1444765 seconds
+[Worker1] Imported GUID: 3c9e3c40f8ce455448d8fbfd1b4c3de4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Vase_4.fbx - Importer: PreviewImporter -> (ImportResultId: 'fc01b1951df1fe785ef339c9f185e595') in 0.1364878 seconds
+[Worker2] Imported GUID: 779c3967fca09614bb2a2b75c7e4a109 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Handcart.fbx - Importer: PreviewImporter -> (ImportResultId: '0349f5743bdc056959675df44c1f3355') in 0.6080282 seconds
+[Worker1] Imported GUID: decb78d3c011cee4aa4d895297961751 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Meshes/Vase_5.fbx - Importer: PreviewImporter -> (ImportResultId: '8bd207094f3c38f3bce3653747a4ba84') in 0.0598133 seconds
+Worker ready: AssetImportWorkerHW3 3
 Worker ready: AssetImportWorkerHW4 4
-Asset Pipeline Refresh (id=11345cb834a93e94fbc1085208d793a8): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker2] Imported GUID: 1a92f62de994a12498e31b91d43659c2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Mug_01.mat - Importer: PreviewImporter -> (ImportResultId: '8a986378f4d0a38479623f4bdb92086a') in 0.0352683 seconds
-[Worker3] Imported GUID: 4af02dadd59d451429a217c7a33e92a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Mug_02.mat - Importer: PreviewImporter -> (ImportResultId: '1f61d574c7df55ebbbcf5953d2a66bec') in 0.0355569 seconds
-[Worker3] Imported GUID: d66d00ddcf640324b908cbd8ff7158c5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_4.mat - Importer: PreviewImporter -> (ImportResultId: 'b1bfab7c2a1321df9c4e0b06cf30034e') in 0.0241795 seconds
-[Worker2] Imported GUID: 69d8d0baa90a56e4bb831a21fd7d8348 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_5.mat - Importer: PreviewImporter -> (ImportResultId: '7eab6f86c12e65e34641dc8e10e28ca9') in 0.025196 seconds
-[Worker2] Imported GUID: 65c30064b3f24ec4e99e827875fb74e4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart.mat - Importer: PreviewImporter -> (ImportResultId: 'fe44b80486a2a7d7f89558306d55dd79') in 0.0235308 seconds
-[Worker3] Imported GUID: 6c541b2c1c19b7445bf9cdd6cc5f338b - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Folding_Ladder.mat - Importer: PreviewImporter -> (ImportResultId: '7d53f483b214f8d22fe06bcbec1c3aee') in 0.024644 seconds
-[Worker2] Imported GUID: c2489dcdb3b75f242adf05cf2b0a42a3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Rope.mat - Importer: PreviewImporter -> (ImportResultId: '267bdd402c8f5698e13d2f4705796780') in 0.0188039 seconds
-[Worker3] Imported GUID: 20a77b7c40367304bb2dff3734be08da - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_3.mat - Importer: PreviewImporter -> (ImportResultId: '1f7cc5b1fcc6fdcb357908716492bc1f') in 0.0211454 seconds
-[Worker2] Imported GUID: 3ac582ebe180db049834f8d958d2c3b9 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Rope.mat - Importer: PreviewImporter -> (ImportResultId: 'b74056ee07fa6b186ecd4815d91f6431') in 0.0282695 seconds
-[Worker3] Imported GUID: 1b5379e5c1c279744bfb4c0ab66f6e23 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_01.mat - Importer: PreviewImporter -> (ImportResultId: 'd537ceeb84a94c22dda007bc2f23e7a6') in 0.0258766 seconds
-[Worker3] Imported GUID: b1e1e275d9af49c46b52f87166817406 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wheel_Shaft.mat - Importer: PreviewImporter -> (ImportResultId: '73a7d2231006df395fa23f034a0c208b') in 0.0768875 seconds
-[Worker2] Imported GUID: c35a53a628a7f0f45898ec6a5b2c9952 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Box.mat - Importer: PreviewImporter -> (ImportResultId: '9f923b60a63f992e4c66bd1e4b427d24') in 0.0783575 seconds
-[Worker3] Imported GUID: c053624a854dc104f9ccad4a2c33a743 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_2.mat - Importer: PreviewImporter -> (ImportResultId: 'a6427389f8adbe708a6bc08ea0915198') in 0.0255003 seconds
-[Worker2] Imported GUID: 0990310b02821194abe0bc0a5307001f - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart_Barrel.mat - Importer: PreviewImporter -> (ImportResultId: '19ae1dad35a3f1c8a087a7cd8a0ccbc8') in 0.0251399 seconds
-[Worker2] Imported GUID: 480bbde571f90c042bf511ad2ef015a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_1.mat - Importer: PreviewImporter -> (ImportResultId: 'a4756a3c3b80249dd74c1771cc665196') in 0.0342204 seconds
-[Worker3] Imported GUID: 33b85920f04b6b147bbfe5050ca5ad95 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Bucket.mat - Importer: PreviewImporter -> (ImportResultId: 'dd02dbea2415d23bb424db77f90ebd6b') in 0.037119 seconds
-[Worker2] Imported GUID: 8b006938b8455d1448418e1c6b060e01 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Cloth.mat - Importer: PreviewImporter -> (ImportResultId: '46e6d28e9bbbe19b902c81b57b47b234') in 0.0263083 seconds
-[Worker3] Imported GUID: 99b3a4888702c0a4bbb0600894cd8f14 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Wood.mat - Importer: PreviewImporter -> (ImportResultId: 'e1062bb54b084da869e6b54c05f6c3b2') in 0.0255951 seconds
-[Worker2] Imported GUID: b79f8adc2ad3fad4592c90b8bfec1673 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Old_Table.mat - Importer: PreviewImporter -> (ImportResultId: '27e3b76d66f2ac84132fbeb11e613229') in 0.0316858 seconds
-[Worker3] Imported GUID: fae0f597145a3f44e957fdca937809f3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_03.mat - Importer: PreviewImporter -> (ImportResultId: 'c6963f567dfe013b074121215956e202') in 0.0311193 seconds
-[Worker3] Imported GUID: 8c7c71b9659a6404fb5759c0c88245a2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Floor.mat - Importer: PreviewImporter -> (ImportResultId: 'c1d8064b07ff3dc019a78cc5ad68f2ac') in 0.0195901 seconds
-[Worker2] Imported GUID: 9356f583545f31c409ceb51b01a9bf0b - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart_Rope.mat - Importer: PreviewImporter -> (ImportResultId: '259f0337bfda6f38b57cd7d680f0c67a') in 0.0293727 seconds
-[Worker3] Imported GUID: 9001a0a52efafcc41bcde1d68dba6bda - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Pallette.mat - Importer: PreviewImporter -> (ImportResultId: 'f5a0510c93cbf067d88e7cef330405a2') in 0.0356662 seconds
-[Worker2] Imported GUID: 8d04bdc4cf76d914e8cda51c415836c0 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_02.mat - Importer: PreviewImporter -> (ImportResultId: '5407c7850361ee4ed6e832e563b5eb9c') in 0.0943751 seconds
-[Worker5] Imported GUID: 755320d19a02dd2498542ed475d50a5a - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Pot.mat - Importer: PreviewImporter -> (ImportResultId: '8c61014b6ffe23c1b25d9d93d45b963d') in 0.4976605 seconds
-[Worker4] Imported GUID: 530db82db7c1d45498ca86ba1ace744c - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Barrel.mat - Importer: PreviewImporter -> (ImportResultId: 'ab54c97bfcc44c4f0c14eeee48a188b6') in 0.5032985 seconds
-Unloading 39 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (76.4 KB). Loaded Objects now: 36378.
-Memory consumption went from 1.20 GB to 1.20 GB.
-Total: 16.728000 ms (FindLiveObjects: 2.798900 ms CreateObjectMapping: 1.513100 ms MarkObjects: 12.318200 ms  DeleteObjects: 0.096900 ms)
+[Worker4] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: PreviewImporter -> (ImportResultId: 'f1b2ab7bf3d45abc8e52be988a5e54ef') in 0.0139313 seconds
+[Licensing::Client] Successfully resolved entitlement details
 
-Asset Pipeline Refresh (id=5a692f0740a340146aadd51dd1939e4f): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=8f5f9c7bc2d5a174d885cd48c72a8b4e): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
--- Listing OpenCL platforms(s) --
- * OpenCL platform 0
-	PROFILE = FULL_PROFILE
-	VERSION = OpenCL 3.0 CUDA 13.5.49
-	NAME = NVIDIA CUDA
-	VENDOR = NVIDIA Corporation
- * OpenCL platform 1
-	PROFILE = FULL_PROFILE
-	VERSION = OpenCL 2.1 AMD-APP (3652.0)
-	NAME = AMD Accelerated Parallel Processing
-	VENDOR = Advanced Micro Devices, Inc.
--- Listing OpenCL device(s) --
- * OpenCL platform 0, device 0 
-	DEVICE_TYPE = 4
-	DEVICE_NAME = NVIDIA GeForce RTX 4070 SUPER
-	DEVICE_VENDOR = NVIDIA Corporation
-	DEVICE_VERSION = OpenCL 3.0 CUDA
-	DRIVER_VERSION = 621.24
-	DEVICE_MAX_COMPUTE_UNITS = 56
-	DEVICE_MAX_CLOCK_FREQUENCY = 2640
-	CL_DEVICE_MAX_CONSTANT_BUFFER_SIZE = 65536
-	CL_DEVICE_HOST_UNIFIED_MEMORY = false
-	CL_DEVICE_MAX_MEM_ALLOC_SIZE = 3219521536
-	DEVICE_GLOBAL_MEM_SIZE = 12878086144
- * OpenCL platform 1, device 0 
-	DEVICE_TYPE = 4
-	DEVICE_NAME = gfx1036
-	DEVICE_VENDOR = Advanced Micro Devices, Inc.
-	DEVICE_VERSION = OpenCL 2.0 AMD-APP (3652.0)
-	DRIVER_VERSION = 3652.0 (PAL,LC)
-	DEVICE_MAX_COMPUTE_UNITS = 1
-	DEVICE_MAX_CLOCK_FREQUENCY = 2200
-	CL_DEVICE_MAX_CONSTANT_BUFFER_SIZE = 32320848691
-	CL_DEVICE_HOST_UNIFIED_MEMORY = true
-	CL_DEVICE_MAX_MEM_ALLOC_SIZE = 32320848691
-	DEVICE_GLOBAL_MEM_SIZE = 38561398784
-	CL_DEVICE_BOARD_NAME_AMD = AMD Radeon(TM) Graphics
-Asset Pipeline Refresh (id=34d4d1f33efffe54d88bd7580e1d086a): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=a7b246fa1321c0f48ab63c424cceeae5): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=be186db49fe2dee41910972a8187ca25): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Loaded scene 'Library/Unused/8a2a409dbd77be542a0803aa78c96838'
-	Deserialize:            0.203 ms
-	Integration:            0.089 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.306 ms
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 19 unused Assets / (64.6 KB). Loaded Objects now: 36494.
-Memory consumption went from 1.22 GB to 1.22 GB.
-Total: 17.885400 ms (FindLiveObjects: 2.773000 ms CreateObjectMapping: 1.388300 ms MarkObjects: 13.637500 ms  DeleteObjects: 0.085600 ms)
+[main 2026-12-17T20:13:57.184Z] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\Ryan\AppData\Local\Programs\Microsoft VS Code\b0a88f1ae0\resources\app\node-compile-cache\main, active: C:\Users\Ryan\AppData\Local\Programs\Microsoft VS Code\b0a88f1ae0\resources\app\node-compile-cache\main\v24.22.3-x64-c7cbf323)
+[main 2026-12-17T20:13:57.195Z] StorageMainService: creating application shared storage
+[main 2026-12-17T20:13:57.353Z] [shared storage] Creating shared storage database at 'c:\Users\Ryan\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-12-17T20:13:57.353Z] [shared storage] Initializing fallback application storage (path: c:\Users\Ryan\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-12-17T20:13:57.375Z] [shared storage] Fallback application storage initialized with 169 items
+[main 2026-12-17T20:13:58.274Z] update#setState idle
+[main 2026-12-17T20:13:58.295Z] AgentHostProcessManager: agent host started
+[main 2026-12-17T20:13:58.519Z] vscode-file: Refused to load resource c:\Users\Ryan\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\extensions\theme-seti\icons\seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/c:/Users/Ryan/AppData/Local/Programs/Microsoft%20VS%20Code/c1c08d4bc3/resources/app/extensions/theme-seti/icons/seti.woff)
+(node:43108) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-12-17T20:14:00.992Z] [AgentHost:stderr] (node:44044) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
 
-Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3 unused Assets / (4.5 KB). Loaded Objects now: 36510.
-Memory consumption went from 1.22 GB to 1.22 GB.
-Total: 18.082300 ms (FindLiveObjects: 3.136100 ms CreateObjectMapping: 1.600700 ms MarkObjects: 13.277900 ms  DeleteObjects: 0.066900 ms)
-
-Loaded scene 'Library/Unused/25b7bec95ee9e26449e52e880229b2ab'
-	Deserialize:            0.266 ms
-	Integration:            0.098 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.378 ms
-Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (3.5 KB). Loaded Objects now: 36502.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 16.848000 ms (FindLiveObjects: 2.829200 ms CreateObjectMapping: 1.406300 ms MarkObjects: 12.540200 ms  DeleteObjects: 0.071700 ms)
-
-Asset Pipeline Refresh (id=1e3b73d16bf697b4bba4892ef1dd9192): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4 unused Assets / (4.7 KB). Loaded Objects now: 36502.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 16.991900 ms (FindLiveObjects: 3.167600 ms CreateObjectMapping: 1.542700 ms MarkObjects: 12.212100 ms  DeleteObjects: 0.069000 ms)
-
-MonoPathRemapper: Attempts to remap: 48278; Successful remaps: 19014
+[main 2026-12-17T20:14:29.253Z] update#setState checking for updates
+[main 2026-12-17T20:14:29.282Z] update#setState idle
+Asset Pipeline Refresh (id=a6837ef0257229147b6888e061d4eb50): Total: 0.014 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 46493; Successful remaps: 19014
 Serialized file version minimum: 23, current 23
 [LAYOUT] About to save layout C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/Ryan/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
@@ -667,17 +579,14 @@ Input System module state changed to: Shutdown.
 [Physics::Module] Id: 0xf2b8ea05
 [Licensing::IpcConnector] LicenseClient-Ryan-6000.5.9-notifications channel disconnected successfully.
 [Licensing::IpcConnector] LicenseClient-Ryan-6000.5.9 channel disconnected successfully.
+[main 2026-12-17T20:17:55.599Z] Extension host with pid 36612 exited with code: 0, signal: unknown.
 Shut down.
 Lingering sessions upon destruction of worker manager
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000004828, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000004828, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 5204
+debugger-agent: Unable to listen on 5112
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797533599620,"processId":41832,"allocatedMemory":53872255,"memoryLabels":[{"Default":234662},{"Permanent":15516},{"NewDelete":67509},{"Thread":4215416},{"Manager":824872},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":870861},{"Material":24},{"GfxDevice":88656},{"GfxThread":30720},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":154880},{"Input":45280},{"JobScheduler":256},{"TextLib":31702},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1609004},{"BaseObject":1621960},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":129395},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10080},{"StaticString":3808},{"Utility":2675058},{"Curl":1436},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7208},{"WebRequest":11897},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33094460},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":1320168},{"CoreStats":13688},{"Identifiers":6768},{"Gui":806782},{"EditorUtility":416136},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5049538},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36298},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3478},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797538676455,"processId":39008,"allocatedMemory":53490639,"memoryLabels":[{"Default":243726},{"Permanent":15516},{"NewDelete":70349},{"Thread":4207480},{"Manager":824904},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":870797},{"Material":24},{"GfxDevice":61400},{"GfxThread":6912},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":119920},{"Input":45280},{"JobScheduler":256},{"TextLib":31702},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1609004},{"BaseObject":1621960},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":153175},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10162},{"StaticString":3808},{"Utility":2675058},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7208},{"WebRequest":11726},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33049484},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":1118664},{"CoreStats":13688},{"Identifiers":6768},{"Gui":806288},{"EditorUtility":343835},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5049578},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36298},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3478},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}

@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1355
     height: 1340
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Project
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -118,7 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 1
-  controlID: 47
+  controlID: 58
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -144,7 +144,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 48
+  controlID: 59
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -170,7 +170,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 49
+  controlID: 60
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -1245,7 +1245,7 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 26.30927, y: 14.813173, z: 35.256042}
+    m_Target: {x: 0, y: 10, z: 0}
     speed: 2
     m_Value: {x: 26.30927, y: 14.813173, z: 35.256042}
   m_RenderMode: 0
@@ -1294,13 +1294,13 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.033584915, y: 0.96561736, z: -0.16109492, w: -0.20128775}
+    m_Target: {x: -0.23076768, y: -0.31321138, z: 0.07873683, w: -0.91786075}
     speed: 2
-    m_Value: {x: -0.03960712, y: 0.96034443, z: -0.1899854, w: -0.2001885}
+    m_Value: {x: -0.033584695, y: 0.96561104, z: -0.16109386, w: -0.20128642}
   m_Size:
-    m_Target: 15.498247
+    m_Target: 10
     speed: 2
-    m_Value: 0.43998423
+    m_Value: 15.498247
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1378,20 +1378,17 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 302}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_rawData: 568105584918845954
+      - m_rawData: 568105584918838054
       m_LastClickedID:
-        m_rawData: 568105584918845954
+        m_rawData: 0
       m_ExpandedIDs:
-      - m_rawData: 568105589213755986
-      - m_rawData: 568105584918845044
-      - m_rawData: 568105584918845866
-      - m_rawData: 568105584918846088
+      - m_rawData: 568105589213755874
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: Wooden_Bucket_1
-        m_OriginalName: Wooden_Bucket_1
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -1399,10 +1396,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_rawData: 568105584918849696
+          m_rawData: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 9}
@@ -1627,7 +1624,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs
+    - Assets/Scripts
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1637,7 +1634,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs
+  - Assets/Scripts
   m_LastFoldersGridSize: 96
   m_LastProjectPath: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment
     2 - Optimisation\Assignment 2 - Optimisation
@@ -1647,15 +1644,15 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 568105584918849428
+    - m_rawData: 568105584918849514
     m_LastClickedID:
-      m_rawData: 568105584918849428
+      m_rawData: 568105584918849514
     m_ExpandedIDs:
-    - m_rawData: 568105589213709428
+    - m_rawData: 568105589213709470
     - m_rawData: 0
-    - m_rawData: 568105584918849084
-    - m_rawData: 568105584918849406
-    - m_rawData: 568105584918849430
+    - m_rawData: 568105584918849196
+    - m_rawData: 568105584918849510
+    - m_rawData: 568105584918849524
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1689,7 +1686,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918849084
+    - m_rawData: 568105584918849196
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1718,9 +1715,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_rawData: 568105584918845954
+    - m_rawData: 568105584918838054
     m_LastClickedEntityId:
-      m_rawData: 568105584918845954
+      m_rawData: 568105584918838054
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_rawData: 568105584918849516

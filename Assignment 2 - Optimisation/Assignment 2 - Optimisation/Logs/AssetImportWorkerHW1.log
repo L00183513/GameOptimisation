@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T17:45:57.8555755Z"
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 32501 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT" at "2026-12-17T17:23:54.5722313Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-17T17:23:54Z
+Date: 2026-12-17T17:45:57Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
@@ -15,15 +15,15 @@ C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
 -name
 AssetImportWorkerHW1
 -projectPath
-C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-60759
+52574
 -parentPid
-6512
+36788
 -analyticsCloudUserId
-5773706238351
+5774069906600
 -analyticsCloudProjectId
 5d5d65c1-c81c-472d-bb66-aeba4b8d1a39
 -analyticsLocalProjectId
@@ -31,14 +31,14 @@ Logs/AssetImportWorkerHW1.log
 -editorAnalyticsEnabled
 1
 -cbmEditorLicense
-75f568066b2143dd15ab20b7d3b612fb871674dd
+a0f61479ab07aa93e1de17327a7908139ec67704
 -cbmMachineId
-BykjOi8y5ZzFa4X2BSovj5LFen0=
+hy/dr2e6vzQ/jEohCM/MHZFrOUM=
 -licensingIpc
-LicenseClient-RyanDuffy-STUDENT
+LicenseClient-Ryan
 -noDiagnosticSwitchPersistentStore
 -job-worker-count
-7
+11
 -background-job-worker-count
 8
 -asset-garbage-collectors
@@ -46,8 +46,8 @@ LicenseClient-RyanDuffy-STUDENT
 -force-d3d12
 -name
 AssetImport
-Successfully changed project path to: C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
-C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+Successfully changed project path to: C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -85,19 +85,13 @@ C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [17124]  Target information:
+Player connection [39176]  Target information:
 
-Player connection [17124]  * "[IP] 172.16.15.57 [Port] 0 [Flags] 2 [Guid] 3543983463 [EditorId] 3543983463 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [39176]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 3845773663 [EditorId] 3845773663 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17124]  * "[IP] 192.168.53.1 [Port] 0 [Flags] 2 [Guid] 3543983463 [EditorId] 3543983463 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [17124]  * "[IP] 192.168.145.1 [Port] 0 [Flags] 2 [Guid] 3543983463 [EditorId] 3543983463 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [17124]  * "[IP] 169.254.0.75 [Port] 0 [Flags] 2 [Guid] 3543983463 [EditorId] 3543983463 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [17124] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17124] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 7
+Player connection [39176] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [39176] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -108,66 +102,48 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 4.50 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 7.92 ms, found 4 plugins.
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
+[Subsystems] Discovering subsystems at path C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
 Forcing GfxDevice: Direct3D 12
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
-    Version:         Direct3D 12 [level 12.1]
-    Renderer:        NVIDIA Quadro P1000 (ID=0x1cb1)
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 SUPER (ID=0x2783)
     Vendor:          NVIDIA
-    VRAM:            4004 MB
-    App VRAM Budget: 3403 MB
-    Driver:          32.0.15.8278
+    VRAM:            11997 MB
+    App VRAM Budget: 11229 MB
+    Driver:          32.0.16.2124
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.3'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
+[Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T17:45:58.6674078Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9484, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              390448ca43d54d51a7342618b5953f72
+  Correlation Id:          f318db3f61bdad4c8e3773df0d7030c3
+  External correlation Id: 843292327460608023
+  Machine Id:              hy/dr2e6vzQ/jEohCM/MHZFrOUM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T17:45:58.6719853Z"
+[Licensing::Module] Licensing Background thread has ended after 0.82s
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56064
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56400
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Error: HandshakeResponse reported an error:
-	ResponseCode: 505
-	ResponseStatus: Unsupported protocol version '1.18.3'.
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-RyanDuffy-STUDENT"
-[Licensing::IpcConnector] LicenseClient-RyanDuffy-STUDENT channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT-6000.5.9" at "2026-12-17T17:23:55.9241995Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21292, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.3+d7ffd15
-  Session Id:              b5cad8dcb1044daf88daa6800eff1b7b
-  Correlation Id:          6eb3e938276f33a16d288356ffee7c6b
-  External correlation Id: 938922132714390767
-  Machine Id:              BykjOi8y5ZzFa4X2BSovj5LFen0=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-RyanDuffy-STUDENT-6000.5.9" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT-6000.5.9-notifications" at "2026-12-17T17:23:55.9332557Z"
-[Licensing::Module] Licensing Background thread has ended after 1.36s
-[Licensing::Module] Licensing is initialized (took 0.39s).
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 5773706238351-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
-[Licensing::Client] Successfully resolved entitlement details
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-[Licensing::Client] Successfully resolved entitlement details
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
-Registered in 0.398744 seconds.
-[usbmuxd] Start listen thread
-[usbmuxd] Listen thread started
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for UWP target not found
+Registered in 0.002474 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -175,31 +151,35 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.581 seconds
-Domain Reload Profiling: 1605ms
-	BeginReloadAssembly (159ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (483ms)
-	LoadAllAssembliesAndSetupDomain (356ms)
-		LoadAssemblies (155ms)
-		AnalyzeDomain (261ms)
-			TypeCache.Refresh (259ms)
-				TypeCache.ScanAssembly (242ms)
-	FinalizeReload (582ms)
+- Finished resetting the current domain, in  0.544 seconds
+Domain Reload Profiling: 1077ms
+	BeginReloadAssembly (121ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (322ms)
+		LoadAssemblies (117ms)
+		AnalyzeDomain (232ms)
+			TypeCache.Refresh (230ms)
+				TypeCache.ScanAssembly (216ms)
+	FinalizeReload (545ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (15ms)
-			BeforeProcessingInitializeOnLoad (106ms)
-			ProcessInitializeOnLoadAttributes (111ms)
-			ProcessInitializeOnLoadMethodAttributes (260ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (100ms)
+			ProcessInitializeOnLoadMethodAttributes (259ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774069906600-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
 Curl error 3: URL rejected: Malformed input to a URL function
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
   at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
@@ -209,49 +189,45 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\RyanDuff
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <f61864b98d514a7796d400c6975fc870>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <f61864b98d514a7796d400c6975fc870>:0 
 
-Refreshing native plugins compatible for Editor in 3.02 ms, found 4 plugins.
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for UWP target not found
+Refreshing native plugins compatible for Editor in 2.28 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.56 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.023 seconds
-Domain Reload Profiling: 2085ms
-	BeginReloadAssembly (248ms)
+- Finished resetting the current domain, in  0.810 seconds
+Domain Reload Profiling: 1714ms
+	BeginReloadAssembly (221ms)
 		DisableScriptedObjects (11ms)
-		CreateAndSetChildDomain (36ms)
+		CreateAndSetChildDomain (32ms)
 	RebuildCommonClasses (10ms)
 	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (96ms)
-	LoadAllAssembliesAndSetupDomain (687ms)
-		LoadAssemblies (289ms)
-		AnalyzeDomain (391ms)
-			TypeCache.Refresh (279ms)
-				TypeCache.ScanAssembly (260ms)
-			BuildScriptInfoCaches (105ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (577ms)
+		LoadAssemblies (253ms)
+		AnalyzeDomain (310ms)
+			TypeCache.Refresh (192ms)
+				TypeCache.ScanAssembly (177ms)
+			BuildScriptInfoCaches (112ms)
 			ResolveRequiredComponents (4ms)
-	FinalizeReload (1024ms)
+	FinalizeReload (811ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (12ms)
-			BeforeProcessingInitializeOnLoad (116ms)
-			ProcessInitializeOnLoadAttributes (372ms)
-			ProcessInitializeOnLoadMethodAttributes (158ms)
-			AfterProcessingInitializeOnLoad (14ms)
-		AwakeInstancesAfterBackupRestoration (17ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (310ms)
+			ProcessInitializeOnLoadMethodAttributes (119ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 2.67 ms, found 4 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.01 ms, found 4 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 6713 unused Assets / (6.5 MB). Loaded Objects now: 7695.
-Memory consumption went from 342.3 MB to 335.8 MB.
-Total: 10.970000 ms (FindLiveObjects: 0.791000 ms CreateObjectMapping: 2.372000 ms MarkObjects: 4.853100 ms  DeleteObjects: 2.951800 ms)
+Unloading 6713 unused Assets / (5.6 MB). Loaded Objects now: 7697.
+Memory consumption went from 335.9 MB to 330.3 MB.
+Total: 11.227800 ms (FindLiveObjects: 1.092000 ms CreateObjectMapping: 2.017400 ms MarkObjects: 5.897200 ms  DeleteObjects: 2.219100 ms)
 

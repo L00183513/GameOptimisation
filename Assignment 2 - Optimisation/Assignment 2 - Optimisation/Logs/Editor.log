@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T18:44:46.2040365Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T18:54:05.3664856Z"
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-17T18:44:46Z
+Date: 2026-12-17T18:54:05Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
@@ -61,16 +61,16 @@ C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Opt
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [396]  Target information:
+Player connection [17284]  Target information:
 
-Player connection [396]  * "[IP] 192.168.1.14 [Port] 55504 [Flags] 2 [Guid] 1473316865 [EditorId] 1473316865 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17284]  * "[IP] 192.168.1.14 [Port] 55504 [Flags] 2 [Guid] 433525933 [EditorId] 433525933 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [396] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [396] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [17284] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17284] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-41832" after 0.2 seconds.
+[Package Manager] Connected to IPC stream "Upm-39468" after 0.2 seconds.
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
@@ -78,21 +78,21 @@ Input System module state changed to: Initialized.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
 [Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
 [Licensing::IpcConnector] Channel LicenseClient-Ryan-6000.5.9 doesn't exist
-[Licensing::Module] Successfully launched the LicensingClient (PId: 38972)
+[Licensing::Module] Successfully launched the LicensingClient (PId: 44928)
 Starting IPC server.
 Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Ryan-6000.5.9, press Ctrl-C to exit.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T18:44:47.0696454Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 38972, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T18:54:06.2257028Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 44928, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              95482ac6aa6a4bd6b3897b30a9fb832d
-  Correlation Id:          9d5d43f88659e618b53d9940c5b90b37
-  External correlation Id: 7934299075393504668
+  Session Id:              cb4dd6ef2b384c9a8fa6cf6ce3350ea1
+  Correlation Id:          e7a22969e8b28f8d6b61e7c62a2f0e61
+  External correlation Id: 7455871859275621700
   Machine Id:              hy/dr2e6vzQ/jEohCM/MHZFrOUM=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.24s, validation: 0.11s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T18:44:47.1889292Z"
-[Licensing::Module] Connected to LicensingClient (PId: 38972, launch time: 0.00, total connection time: 0.36s)
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.25s, validation: 0.12s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T18:54:06.3487502Z"
+[Licensing::Module] Connected to LicensingClient (PId: 44928, launch time: 0.00, total connection time: 0.37s)
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated the access token iSON6gUyhl...
 [Licensing::Client] Successfully resolved entitlement details
@@ -104,7 +104,7 @@ Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Ryan-6000.5.9, pr
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] Licensing Background thread has ended after 1.02s
-[Licensing::Module] Licensing is initialized (took 0.66s).
+[Licensing::Module] Licensing is initialized (took 0.67s).
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -113,7 +113,6 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Artifact Garbage Collection - Removed 6 unused hashed content files
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
@@ -138,35 +137,35 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56832
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56468
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001769 seconds.
+Registered in 0.001718 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.396 seconds
-Domain Reload Profiling: 793ms
-	BeginReloadAssembly (111ms)
+- Finished resetting the current domain, in  0.382 seconds
+Domain Reload Profiling: 777ms
+	BeginReloadAssembly (106ms)
 		CreateAndSetChildDomain (15ms)
 	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (55ms)
-	LoadAllAssembliesAndSetupDomain (215ms)
-		LoadAssemblies (93ms)
-		AnalyzeDomain (158ms)
-			TypeCache.Refresh (157ms)
-				TypeCache.ScanAssembly (145ms)
-	FinalizeReload (397ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (221ms)
+		LoadAssemblies (88ms)
+		AnalyzeDomain (153ms)
+			TypeCache.Refresh (151ms)
+				TypeCache.ScanAssembly (139ms)
+	FinalizeReload (384ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (67ms)
-			ProcessInitializeOnLoadAttributes (74ms)
-			ProcessInitializeOnLoadMethodAttributes (199ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (69ms)
+			ProcessInitializeOnLoadMethodAttributes (192ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -249,7 +248,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 28.0532ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 21.8439ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
@@ -267,11 +266,11 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 231.1751ms
-ExitCode: 0 Duration: 0s490ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 45.1356ms
+ExitCode: 0 Duration: 0s329ms
 [745/947    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.46 seconds), 1 items updated, 947 evaluated
-AssetDatabase: script compilation time: 0.815911s
+*** Tundra build success (0.30 seconds), 1 items updated, 947 evaluated
+AssetDatabase: script compilation time: 0.677719s
 Begin MonoManager ReloadAssembly
 DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
@@ -283,32 +282,32 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Pro
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <f61864b98d514a7796d400c6975fc870>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <f61864b98d514a7796d400c6975fc870>:0 
 
+Refreshing native plugins compatible for Editor in 2.22 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 2.11 ms, found 4 plugins.
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.466 seconds
-Domain Reload Profiling: 3212ms
-	BeginReloadAssembly (302ms)
-		DisableScriptedObjects (32ms)
-		CreateAndSetChildDomain (155ms)
-	RebuildCommonClasses (7ms)
+- Finished resetting the current domain, in  2.443 seconds
+Domain Reload Profiling: 3179ms
+	BeginReloadAssembly (298ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (161ms)
+	RebuildCommonClasses (6ms)
 	RebuildNativeTypeToScriptingClass (12ms)
 	initialDomainReloadingComplete (49ms)
-	LoadAllAssembliesAndSetupDomain (376ms)
-		LoadAssemblies (168ms)
-		AnalyzeDomain (192ms)
-			TypeCache.Refresh (118ms)
-				TypeCache.ScanAssembly (110ms)
-			BuildScriptInfoCaches (67ms)
+	LoadAllAssembliesAndSetupDomain (370ms)
+		LoadAssemblies (164ms)
+		AnalyzeDomain (189ms)
+			TypeCache.Refresh (117ms)
+				TypeCache.ScanAssembly (109ms)
+			BuildScriptInfoCaches (65ms)
 			ResolveRequiredComponents (5ms)
-	FinalizeReload (2467ms)
+	FinalizeReload (2444ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (1959ms)
-			ProcessInitializeOnLoadMethodAttributes (173ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (21ms)
+			BeforeProcessingInitializeOnLoad (58ms)
+			ProcessInitializeOnLoadAttributes (1932ms)
+			ProcessInitializeOnLoadMethodAttributes (133ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
 Starting new worker id: 0 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW0.log
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
@@ -334,65 +333,65 @@ UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
 
-Asset Pipeline Refresh (id=d3d2be475a976b549a7695214c1fbb9f): Total: 4.696 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=53409168fb76f2148af64c895578b0a6): Total: 4.553 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=2919 ms
-		Asset DB Callback time: managed=83 ms, native=20 ms
-		Scripting: domain reloads=1, domain reload time=799 ms, compile time=818 ms, other=54 ms
+		Asset DB Process Time: managed=0 ms, native=2943 ms
+		Asset DB Callback time: managed=56 ms, native=20 ms
+		Scripting: domain reloads=1, domain reload time=788 ms, compile time=693 ms, other=51 ms
 		Project Asset Count: scripts=1401, non-scripts=2811
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 22.166ms
-	ApplyChangesToAssetFolders: 0.694ms
-	Scan: 133.879ms
-	Collect global state as custom dependencies: 14.659ms
-	CategorizeScriptCompilationAssets: 36.837ms
-	ProcessAssetsWithTransientArtifactChanges: 60.846ms
-	CategorizeAssets: 39.050ms
-	CompileScripts: 817.582ms
-	ImportOutOfDateAssets: 2522.198ms (2482.014ms without children)
-		UnloadImportedAssets: 0.791ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.461ms
-		ImportSchedulerStart: 38.887ms
-	PostProcessAllAssets: 84.010ms
-		MonoPostProcessAllAssets: 83.937ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.025ms
-			SyncVS.PostprocessSyncProject 19.657ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.508ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 2.964ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.304ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.702ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.458ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.320ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.276ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.245ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.213ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.172ms
-	UnloadStreamsBegin: 2.618ms
-	PersistCurrentRevisions: 0.077ms
-	GenerateScriptTypeHashes: 1.173ms
-	GenerateScriptTypeSerializationHashes: 2.368ms
-	Untracked: 955.877ms
+	InvokePackagesCallback: 22.329ms
+	ApplyChangesToAssetFolders: 0.809ms
+	Scan: 163.617ms
+	Collect global state as custom dependencies: 15.756ms
+	CategorizeScriptCompilationAssets: 38.968ms
+	ProcessAssetsWithTransientArtifactChanges: 62.236ms
+	CategorizeAssets: 39.479ms
+	CompileScripts: 692.622ms
+	ImportOutOfDateAssets: 2505.616ms (2468.139ms without children)
+		UnloadImportedAssets: 0.751ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.450ms
+		ImportSchedulerStart: 36.233ms
+	PostProcessAllAssets: 56.558ms
+		MonoPostProcessAllAssets: 56.473ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.592ms
+			SyncVS.PostprocessSyncProject 8.644ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 4.284ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.660ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.299ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.591ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.274ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.212ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.208ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.154ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.142ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.136ms
+	UnloadStreamsBegin: 2.558ms
+	PersistCurrentRevisions: 0.076ms
+	GenerateScriptTypeHashes: 1.463ms
+	GenerateScriptTypeSerializationHashes: 3.522ms
+	Untracked: 947.205ms
 
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Scanning for USB devices : 27.459ms
+Scanning for USB devices : 29.257ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Assignment 2 - Optimisation
 Unloading 34 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/SampleScene.unity'
-	Deserialize:            101.501 ms
-	Integration:            455.932 ms
-	Integration of assets:  4.226 ms
-	Thread Wait Time:       0.083 ms
-	Total Operation Time:   561.742 ms
-Unloading 6729 unused Assets / (7.5 MB). Loaded Objects now: 35090.
-Memory consumption went from 0.50 GB to 508.1 MB.
-Total: 22.155400 ms (FindLiveObjects: 4.013600 ms CreateObjectMapping: 2.703100 ms MarkObjects: 7.783100 ms  DeleteObjects: 7.653100 ms)
+	Deserialize:            105.349 ms
+	Integration:            466.773 ms
+	Integration of assets:  4.399 ms
+	Thread Wait Time:       0.079 ms
+	Total Operation Time:   576.600 ms
+Unloading 6729 unused Assets / (6.6 MB). Loaded Objects now: 35090.
+Memory consumption went from 0.50 GB to 507.2 MB.
+Total: 19.296700 ms (FindLiveObjects: 2.927300 ms CreateObjectMapping: 2.424400 ms MarkObjects: 6.832500 ms  DeleteObjects: 7.109500 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 Worker ready: AssetImportWorkerHW0 0
@@ -402,18 +401,18 @@ Worker ready: AssetImportWorkerHW0 0
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 9.391 seconds
-	Project init time: 				7.654 seconds
+[Project] Loading completed in 9.202 seconds
+	Project init time: 				7.490 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.831 seconds
-		Asset Database init time: 		0.219 seconds
+		Package Manager init time: 		0.845 seconds
+		Asset Database init time: 		0.180 seconds
 		Global illumination init time: 	0.002 seconds
-		Assemblies load time: 			0.832 seconds
+		Assemblies load time: 			0.815 seconds
 		Unity extensions init time: 	0.027 seconds
-		Asset Database refresh time: 	4.696 seconds
-	Scene opening time: 			1.559 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797533095586,"processId":41832,"projectLoad":9.391003999999999,"projectInit":7.6535034,"templateInit":0.0,"packageManagerInit":0.8307315,"assetDatabaseInit":0.2193447,"globalIlluminationInit":0.002214,"assembliesLoad":0.8315692,"unityExtensionsInit":0.027414,"assetDatabaseRefresh":4.6962099,"sceneOpening":1.5585838}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797533095586,"processId":41832,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+		Asset Database refresh time: 	4.553 seconds
+	Scene opening time: 			1.553 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797533654560,"processId":39468,"projectLoad":9.2019863,"projectInit":7.4902463,"templateInit":0.0,"packageManagerInit":0.845481,"assetDatabaseInit":0.1803567,"globalIlluminationInit":0.0021892,"assembliesLoad":0.814808,"unityExtensionsInit":0.027362,"assetDatabaseRefresh":4.553293,"sceneOpening":1.5527579}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797533654560,"processId":39468,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -455,208 +454,1532 @@ UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
 
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
-Asset Pipeline Refresh (id=47e639773b4d43c46bea4bf36fa9117c): Total: 0.083 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Request Asset Garbage Collect because used heap size increased from 508.3 MB to 0.96 GB, exceeding the threshold of 256.0 MB.
+Asset Pipeline Refresh (id=0f544c3b4e6b7404bb133d8a126b54de): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Request Asset Garbage Collect because used heap size increased from 507.5 MB to 0.98 GB, exceeding the threshold of 256.0 MB.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (4.7 KB). Loaded Objects now: 36211.
-Memory consumption went from 0.95 GB to 0.95 GB.
-Total: 16.009500 ms (FindLiveObjects: 2.989800 ms CreateObjectMapping: 1.730400 ms MarkObjects: 11.203100 ms  DeleteObjects: 0.085300 ms)
+Unloading 80 unused Assets / (17.1 MB). Loaded Objects now: 36239.
+Memory consumption went from 0.97 GB to 0.95 GB.
+Total: 22.128700 ms (FindLiveObjects: 2.792800 ms CreateObjectMapping: 1.588600 ms MarkObjects: 13.943500 ms  DeleteObjects: 3.802700 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
-Created GICache directory at C:/Users/Ryan/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.015s, timestamps: [10.436 - 10.451]
+[Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at C:/Users/Ryan/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.015s, timestamps: [10.511 - 10.527]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated access token: "iSON6gUy"... (expires: 2026-12-17T20:06:32Z)
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=4e16074f7f0b9cf43a80f3cee0216d47): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Starting new worker id: 1 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW1.log
 Project ID request failed, Reason: The requested URL returned error: 403 (403).
 Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/5d5d65c1-c81c-472d-bb66-aeba4b8d1a39", HTTP error code 403
-.[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8021768b7ef726f4999b8ac05c91cc16') in 0.1628108 seconds
-[Licensing::Client] Successfully resolved entitlement details
-Worker ready: AssetImportWorkerHW1 1
-Request Asset Garbage Collect because used heap size increased from 0.95 GB to 1.20 GB, exceeding the threshold of 256.0 MB.
-Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 93 unused Assets / (17.1 MB). Loaded Objects now: 36252.
-Memory consumption went from 1.20 GB to 1.19 GB.
-Total: 20.040500 ms (FindLiveObjects: 2.619200 ms CreateObjectMapping: 1.255800 ms MarkObjects: 12.093500 ms  DeleteObjects: 4.071300 ms)
-
-Asset Pipeline Refresh (id=428b5265ceea51540a8d62831db7a566): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+.[Licensing::Client] Successfully resolved entitlement details
 TrimDiskCacheJob: Current cache size 991mb
-Asset Pipeline Refresh (id=37d917c9d4d21c341a8a3e3c73dfb01c): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Starting new worker id: 2 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW2.log
-Starting new worker id: 3 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW3.log
-[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter -> (ImportResultId: '5483797a2b6af2b9a615aea751f98b06') in 0.426225 seconds
-[Worker1] Imported GUID: 3751e89b3d716604c8a314af900f88a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Mug 2.prefab - Importer: PreviewImporter -> (ImportResultId: '64814c0695937cd98cef96a5fd13d78c') in 0.4145545 seconds
-[Worker0] Imported GUID: b6fbaeccd19f21c40889e95f3a89ebb4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_1.prefab - Importer: PreviewImporter -> (ImportResultId: '8e64291b88246e3e6cf19e6c65969385') in 0.0259007 seconds
-[Worker1] Imported GUID: 493642c9e96b1684eb9ff0f3ebf451e6 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_3.prefab - Importer: PreviewImporter -> (ImportResultId: 'c826540b595de90c23f6f27e6422c04a') in 0.1041493 seconds
-[Worker0] Imported GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab - Importer: PreviewImporter -> (ImportResultId: '44e15f7603ae8ce2fdfaa0ed77e2da0b') in 0.1338791 seconds
-[Worker1] Imported GUID: b863e7e226b08604087a1f371eb22fe3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Palette.prefab - Importer: PreviewImporter -> (ImportResultId: '3d1eafd6ecc908e0c266305302bb45e3') in 0.0656857 seconds
-[Worker0] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter -> (ImportResultId: '8668d10e5f00c553a214ca6e1d7da7d1') in 0.0228154 seconds
-[Worker1] Imported GUID: d38ae352f7fbf4f4e9507b4e9a34b7c8 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_01.prefab - Importer: PreviewImporter -> (ImportResultId: 'bb1f29b4887884595a6c6e7b9918ceb8') in 0.0224309 seconds
-[Worker0] Imported GUID: f51e96ef4b172374981b5a6f01ac58aa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_4.prefab - Importer: PreviewImporter -> (ImportResultId: '7e87e73044485aba95f7b409c6384c38') in 0.021196 seconds
-[Worker1] Imported GUID: 174eb8fb8004e0748915af6493a61169 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_02.prefab - Importer: PreviewImporter -> (ImportResultId: '99711e04f9f014ab49f95fce112f6546') in 0.0223686 seconds
-[Worker0] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter -> (ImportResultId: 'f41139b284d4d8552cc54df06edfd50d') in 0.0212179 seconds
-[Worker1] Imported GUID: 491def948aa65fc4fbdff5dff6a9fbe7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Rope.prefab - Importer: PreviewImporter -> (ImportResultId: '128c41de8de3dc8ec7c1665ad04dc7d6') in 0.018841 seconds
-[Worker0] Imported GUID: dcdc9ed1a56113a44baec140c1279ddc - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Pot.prefab - Importer: PreviewImporter -> (ImportResultId: 'c2fa23474179e80304e66f0389889255') in 0.0225041 seconds
-[Worker0] Imported GUID: 38cb6faedc67b15499900d6713bdc3f5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_2.prefab - Importer: PreviewImporter -> (ImportResultId: '9424338f96e970be67eddee77fba3410') in 0.0531374 seconds
-[Worker1] Imported GUID: 07eee3fc62653064fb619d72c1268219 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Tent.prefab - Importer: PreviewImporter -> (ImportResultId: 'fba735f6f8e69d457f3281198457341d') in 0.0706358 seconds
-[Worker0] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter -> (ImportResultId: 'ca740ef198c0f895380a170ddfa9983c') in 0.0235677 seconds
-[Worker0] Imported GUID: d0878b909227cbd41b216a13a743e541 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay_Mug.prefab - Importer: PreviewImporter -> (ImportResultId: 'add251a5b3cb7cd4c65d8dde3dc327f8') in 0.0220577 seconds
-[Worker1] Imported GUID: 85d875ab1f56a9d43aee68988831d0a9 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Handcart.prefab - Importer: PreviewImporter -> (ImportResultId: '87e763c833c620a220870e2062961684') in 0.0538056 seconds
-[Worker0] Imported GUID: b2e08358eb70e1b418813a009e4d7bfa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_03.prefab - Importer: PreviewImporter -> (ImportResultId: '36a934b92c1a0a326c22532e6c43c8a8') in 0.0247758 seconds
-[Worker1] Imported GUID: e4bc84c34ccfc594c9a783850bc943d8 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Old_Table.prefab - Importer: PreviewImporter -> (ImportResultId: '663a91b055121d8675ccdc2289a6a137') in 0.0296087 seconds
-Worker ready: AssetImportWorkerHW2 2
-Worker ready: AssetImportWorkerHW3 3
-Asset Pipeline Refresh (id=4f78137e89fbb3e4595ea20c3df538f2): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=e2ece71ff39fcea4db3157b42df00e08): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Loaded scene 'Library/Unused/16fd03b005554cd46acfeb12b391eea8'
-	Deserialize:            0.263 ms
-	Integration:            0.251 ms
+Scanning for USB devices : 27.551ms
+Scanning for USB devices : 25.702ms
+Scanning for USB devices : 27.442ms
+Scanning for USB devices : 25.872ms
+Scanning for USB devices : 25.913ms
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=baffaaa2f2d0f5e4193baa7279a0186f): Total: 0.027 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=084e316c07894634ca03e48a07299850): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0594321409ad9ab42b4539eec948a110): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=51cb5cb104ef8a846861ec296a4af664): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Request Asset Garbage Collect because used heap size increased from 0.95 GB to 1.29 GB, exceeding the threshold of 256.0 MB.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (20.2 KB). Loaded Objects now: 36295.
+Memory consumption went from 1.30 GB to 1.30 GB.
+Total: 15.753500 ms (FindLiveObjects: 2.855700 ms CreateObjectMapping: 1.338400 ms MarkObjects: 11.098800 ms  DeleteObjects: 0.459400 ms)
+
+Reduced additional punctual light shadows resolution by 8 to make 144 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEngine.Rendering.Universal.Internal.AdditionalLightsShadowCasterPass:Setup (UnityEngine.Rendering.Universal.UniversalRenderingData,UnityEngine.Rendering.Universal.UniversalCameraData,UnityEngine.Rendering.Universal.UniversalLightData,UnityEngine.Rendering.Universal.UniversalShadowData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs:417)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnBeforeRendering (UnityEngine.Rendering.RenderGraphModule.RenderGraph) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:761)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnRecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:655)
+UnityEngine.Rendering.Universal.ScriptableRenderer:RecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/ScriptableRenderer.cs:936)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RecordAndExecuteRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.ScriptableRenderer,UnityEngine.Rendering.CommandBuffer,UnityEngine.Camera) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineRenderGraph.cs:27)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCamera (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.UniversalCameraData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:1003)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,UnityEngine.Rendering.Universal.UniversalAdditionalCameraData&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:832)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:807)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:Render (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:624)
+UnityEngine.Rendering.RenderPipeline:InternalRender (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
+
+Reduced additional punctual light shadows resolution by 8 to make 120 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEngine.Rendering.Universal.Internal.AdditionalLightsShadowCasterPass:Setup (UnityEngine.Rendering.Universal.UniversalRenderingData,UnityEngine.Rendering.Universal.UniversalCameraData,UnityEngine.Rendering.Universal.UniversalLightData,UnityEngine.Rendering.Universal.UniversalShadowData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs:417)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnBeforeRendering (UnityEngine.Rendering.RenderGraphModule.RenderGraph) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:761)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnRecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:655)
+UnityEngine.Rendering.Universal.ScriptableRenderer:RecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/ScriptableRenderer.cs:936)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RecordAndExecuteRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.ScriptableRenderer,UnityEngine.Rendering.CommandBuffer,UnityEngine.Camera) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineRenderGraph.cs:27)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCamera (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.UniversalCameraData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:1003)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,UnityEngine.Rendering.Universal.UniversalAdditionalCameraData&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:832)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:807)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:Render (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:624)
+UnityEngine.Rendering.RenderPipeline:InternalRender (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
+
+Reduced additional punctual light shadows resolution by 8 to make 72 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEngine.Rendering.Universal.Internal.AdditionalLightsShadowCasterPass:Setup (UnityEngine.Rendering.Universal.UniversalRenderingData,UnityEngine.Rendering.Universal.UniversalCameraData,UnityEngine.Rendering.Universal.UniversalLightData,UnityEngine.Rendering.Universal.UniversalShadowData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs:417)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnBeforeRendering (UnityEngine.Rendering.RenderGraphModule.RenderGraph) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:761)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnRecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:655)
+UnityEngine.Rendering.Universal.ScriptableRenderer:RecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/ScriptableRenderer.cs:936)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RecordAndExecuteRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.ScriptableRenderer,UnityEngine.Rendering.CommandBuffer,UnityEngine.Camera) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineRenderGraph.cs:27)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCamera (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.UniversalCameraData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:1003)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,UnityEngine.Rendering.Universal.UniversalAdditionalCameraData&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:832)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:807)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:Render (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:624)
+UnityEngine.Rendering.RenderPipeline:InternalRender (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
+
+Asset Pipeline Refresh (id=bb3b94bf387eb6745918825d84ab1c84): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Reduced additional punctual light shadows resolution by 8 to make 144 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEngine.Rendering.Universal.Internal.AdditionalLightsShadowCasterPass:Setup (UnityEngine.Rendering.Universal.UniversalRenderingData,UnityEngine.Rendering.Universal.UniversalCameraData,UnityEngine.Rendering.Universal.UniversalLightData,UnityEngine.Rendering.Universal.UniversalShadowData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs:417)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnBeforeRendering (UnityEngine.Rendering.RenderGraphModule.RenderGraph) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:761)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnRecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:655)
+UnityEngine.Rendering.Universal.ScriptableRenderer:RecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/ScriptableRenderer.cs:936)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RecordAndExecuteRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.ScriptableRenderer,UnityEngine.Rendering.CommandBuffer,UnityEngine.Camera) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineRenderGraph.cs:27)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCamera (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.UniversalCameraData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:1003)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,UnityEngine.Rendering.Universal.UniversalAdditionalCameraData&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:832)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:807)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:Render (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:624)
+UnityEngine.Rendering.RenderPipeline:InternalRender (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=644e6acdc5f54d34daf1379c6f45b4b6): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=15e28632bcc4b764e9580954fe864440): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Loaded scene 'Library/Unused/1ad6ca66f0f283d4684d4b92caf5eb25'
+	Deserialize:            0.200 ms
+	Integration:            0.177 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   0.386 ms
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 27 unused Assets / (68.3 KB). Loaded Objects now: 36420.
+Memory consumption went from 1.40 GB to 1.40 GB.
+Total: 17.290200 ms (FindLiveObjects: 2.704300 ms CreateObjectMapping: 1.334800 ms MarkObjects: 13.130900 ms  DeleteObjects: 0.119200 ms)
+
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: '2cb86e46ab1f27df90ae516f47ba925d') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=934177ea4e28f3b56b4e95d3229cd3ac DependenciesID=d99083efd0601c66df6c9ef535d5b52a StaticDependenciesID=d2c7a341bead2a801d021e95587cce78 
+Asset Pipeline Refresh (id=5a54202acdc752f4299ddf242a95890c): Total: 0.270 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 1 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e841f9609ff6c6c06aae981795f3b096') in 0.090823 seconds
+[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter -> (ImportResultId: '10067440856a28f219593f1571fcb867') in 0.3600527 seconds
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: 'e42e1ef52c157fa3eb4c492968c7299b') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=14e186891bc1b33d84868eeacb7efef1 DependenciesID=33e77a7a962771907815943b2d26034c StaticDependenciesID=8c956fc619d744e9d2070e4b83583b8f 
+Asset Pipeline Refresh (id=c31e9cc090be06f42aff362a887602f1): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter -> (ImportResultId: 'aa92d441ab21f47f67c4382061f923f4') in 0.0260894 seconds
+[Worker0] Imported GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '589c8640d767b79599dda73dc995dfd8') in 0.0113175 seconds
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (4.6 KB). Loaded Objects now: 36375.
+Memory consumption went from 1.38 GB to 1.38 GB.
+Total: 17.668500 ms (FindLiveObjects: 2.923400 ms CreateObjectMapping: 1.452300 ms MarkObjects: 13.222100 ms  DeleteObjects: 0.070100 ms)
+
+Worker ready: AssetImportWorkerHW1 1
+Loaded scene 'Library/Unused/b7512f7f6105bb24e9654aead94bdbf0'
+	Deserialize:            0.302 ms
+	Integration:            0.105 ms
 	Integration of assets:  0.001 ms
 	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.528 ms
+	Total Operation Time:   0.420 ms
+Unloading 11 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8 unused Assets / (3.5 KB). Loaded Objects now: 36394.
+Memory consumption went from 1.38 GB to 1.38 GB.
+Total: 17.827600 ms (FindLiveObjects: 2.978700 ms CreateObjectMapping: 1.486100 ms MarkObjects: 13.288400 ms  DeleteObjects: 0.073400 ms)
+
+Importing 'GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab' with importer (PrefabImporter)
+Imported 'GUID: 19038c810d8f90f41be693e741d27dab' -> (Import Result ID: '0e9599121ca127e1e25161960111f64b') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=0e4613fac50e4e31117501c54bdba350 DependenciesID=578e55ae5ca8c49a00348b47d14a98bb StaticDependenciesID=081e8f9854108cd0dd6df6ce62dbdf8e 
+Asset Pipeline Refresh (id=33e1b26c2c74ff74ca98cf2ecb4fa2de): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter -> (ImportResultId: 'e34900bf98aca4c796d37e55ef3c920f') in 0.3564428 seconds
+[Worker0] Imported GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'db78b2b2dc56fd1c7623dc6a041fc373') in 0.0111566 seconds
 Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 26 unused Assets / (72.7 KB). Loaded Objects now: 36321.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 17.180700 ms (FindLiveObjects: 3.105000 ms CreateObjectMapping: 1.488900 ms MarkObjects: 12.481900 ms  DeleteObjects: 0.103600 ms)
+Unloading 16 unused Assets / (5.0 KB). Loaded Objects now: 36393.
+Memory consumption went from 1.39 GB to 1.39 GB.
+Total: 17.538100 ms (FindLiveObjects: 2.868400 ms CreateObjectMapping: 1.606600 ms MarkObjects: 12.983900 ms  DeleteObjects: 0.078700 ms)
 
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Starting new worker id: 4 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW4.log
-Starting new worker id: 5 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW5.log
-[Worker3] Imported GUID: 41d39e4b8c071444b9dc05f42f2104db - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Barrel_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '98fb1f6f051472a9d29774ba05477e09') in 0.7946713 seconds
-[Worker2] Imported GUID: 23c3aad83010a244ab85df66aceb5965 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Wooden_Bucket_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'a51166afee954ef1454b1087d4b9aa22') in 0.81492 seconds
-[Worker3] Imported GUID: c9e8e2f4abba1774a9387a532afd30ed - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Folding_Ladder_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'bd481d87948182a99ef11709ad043532') in 0.0285695 seconds
-[Worker2] Imported GUID: 05c72ef472f3da347a9198cb5b1bfb23 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_02_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '3ee475c581922de9cee01db6505c28a5') in 0.0262839 seconds
-[Worker2] Imported GUID: 90041e2202281e94aa7e9240b3447b08 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Wooden_Box_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '4877bcd9651f70bad22558f26408fe0d') in 0.1703506 seconds
-[Worker3] Imported GUID: fdd42d20d506d8848916f3c263e469e2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_2_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'e3562cafe87c0a19b2da5d062a419334') in 0.1775595 seconds
-[Worker2] Imported GUID: c92291b1ab594a341a67fe8713bffd4e - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Pot_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '4929e76d42f3d5aad9d32fdad88155dc') in 0.0259237 seconds
-[Worker3] Imported GUID: 4cb05d005d5844a43a910ba66e700013 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Rope_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '14e1546862ed05822251ace0c79f3aa7') in 0.0261319 seconds
-[Worker2] Imported GUID: 06cca3c8867f6fa4b89c18b8a2c0b34c - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_3_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'ba5324e448a7e7ecf65acca20d18bd64') in 0.0172018 seconds
-[Worker3] Imported GUID: a7d3c874c48d64544a75ccf8bccab4f3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/HandCart_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'ccb9ab66dc96fac3fe67ed55183db941') in 0.0178701 seconds
-[Worker2] Imported GUID: f4c8c3989d147bc48a84165ad17c4c1a - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Old_Table_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '72455016da0ddfa8731977ddc075edc8') in 0.0230819 seconds
-[Worker3] Imported GUID: 88ada9a90902eca42842635a38dc02c0 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Palette_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '87edec9d4e6c94a364b3eae7cdde0570') in 0.0189131 seconds
-[Worker2] Imported GUID: 2da9fbe6dbe79d34c85374c1f8685613 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Mug_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '9b31a365c3aef12ef86709fbe5775623') in 0.0208755 seconds
-[Worker3] Imported GUID: d4a4993d1d8dbfa42b42e9faaf029afa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_4_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '2588d0f5c6a506f654177a5c29e4a6b1') in 0.0187537 seconds
-[Worker2] Imported GUID: 019b8aa85b4321649997a9bd5da414d3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Tent_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'd3e3f77becc5b9142b9bbebd002cd138') in 0.0201397 seconds
-[Worker3] Imported GUID: 0d39787853f0bb948addf4b832cf0618 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Clay_Mug_2_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '18019c3800d095a53dc2006841bc93bf') in 0.0201144 seconds
-[Worker2] Imported GUID: bcc8ac0678bfde84b9b6c35d163ae6fd - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_01_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '938a510e4d4f29f2f4621a49e1a27ba7') in 0.0287856 seconds
-[Worker3] Imported GUID: 2b03700f36565ab42892166da5bdcc8e - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_1_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: 'f9d18f855b845f2ec824672f079b6cd7') in 0.033808 seconds
-[Worker3] Imported GUID: 869e70dec4a0d434b861b8ff83fa2ffe - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Crate_03_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '3bc5f8a5c61a38e83cb7b738deb0129d') in 0.0458571 seconds
-[Worker2] Imported GUID: 2246e06ca668c5247b1383096585a183 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Colliders/Vase_5_Collider.fbx - Importer: PreviewImporter -> (ImportResultId: '598792c8b838dc7eca1790524a527620') in 0.0513261 seconds
-Worker ready: AssetImportWorkerHW5 5
-Worker ready: AssetImportWorkerHW4 4
-Asset Pipeline Refresh (id=11345cb834a93e94fbc1085208d793a8): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker2] Imported GUID: 1a92f62de994a12498e31b91d43659c2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Mug_01.mat - Importer: PreviewImporter -> (ImportResultId: '8a986378f4d0a38479623f4bdb92086a') in 0.0352683 seconds
-[Worker3] Imported GUID: 4af02dadd59d451429a217c7a33e92a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Mug_02.mat - Importer: PreviewImporter -> (ImportResultId: '1f61d574c7df55ebbbcf5953d2a66bec') in 0.0355569 seconds
-[Worker3] Imported GUID: d66d00ddcf640324b908cbd8ff7158c5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_4.mat - Importer: PreviewImporter -> (ImportResultId: 'b1bfab7c2a1321df9c4e0b06cf30034e') in 0.0241795 seconds
-[Worker2] Imported GUID: 69d8d0baa90a56e4bb831a21fd7d8348 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_5.mat - Importer: PreviewImporter -> (ImportResultId: '7eab6f86c12e65e34641dc8e10e28ca9') in 0.025196 seconds
-[Worker2] Imported GUID: 65c30064b3f24ec4e99e827875fb74e4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart.mat - Importer: PreviewImporter -> (ImportResultId: 'fe44b80486a2a7d7f89558306d55dd79') in 0.0235308 seconds
-[Worker3] Imported GUID: 6c541b2c1c19b7445bf9cdd6cc5f338b - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Folding_Ladder.mat - Importer: PreviewImporter -> (ImportResultId: '7d53f483b214f8d22fe06bcbec1c3aee') in 0.024644 seconds
-[Worker2] Imported GUID: c2489dcdb3b75f242adf05cf2b0a42a3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Rope.mat - Importer: PreviewImporter -> (ImportResultId: '267bdd402c8f5698e13d2f4705796780') in 0.0188039 seconds
-[Worker3] Imported GUID: 20a77b7c40367304bb2dff3734be08da - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_3.mat - Importer: PreviewImporter -> (ImportResultId: '1f7cc5b1fcc6fdcb357908716492bc1f') in 0.0211454 seconds
-[Worker2] Imported GUID: 3ac582ebe180db049834f8d958d2c3b9 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Rope.mat - Importer: PreviewImporter -> (ImportResultId: 'b74056ee07fa6b186ecd4815d91f6431') in 0.0282695 seconds
-[Worker3] Imported GUID: 1b5379e5c1c279744bfb4c0ab66f6e23 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_01.mat - Importer: PreviewImporter -> (ImportResultId: 'd537ceeb84a94c22dda007bc2f23e7a6') in 0.0258766 seconds
-[Worker3] Imported GUID: b1e1e275d9af49c46b52f87166817406 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wheel_Shaft.mat - Importer: PreviewImporter -> (ImportResultId: '73a7d2231006df395fa23f034a0c208b') in 0.0768875 seconds
-[Worker2] Imported GUID: c35a53a628a7f0f45898ec6a5b2c9952 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Box.mat - Importer: PreviewImporter -> (ImportResultId: '9f923b60a63f992e4c66bd1e4b427d24') in 0.0783575 seconds
-[Worker3] Imported GUID: c053624a854dc104f9ccad4a2c33a743 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_2.mat - Importer: PreviewImporter -> (ImportResultId: 'a6427389f8adbe708a6bc08ea0915198') in 0.0255003 seconds
-[Worker2] Imported GUID: 0990310b02821194abe0bc0a5307001f - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart_Barrel.mat - Importer: PreviewImporter -> (ImportResultId: '19ae1dad35a3f1c8a087a7cd8a0ccbc8') in 0.0251399 seconds
-[Worker2] Imported GUID: 480bbde571f90c042bf511ad2ef015a7 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Vase_1.mat - Importer: PreviewImporter -> (ImportResultId: 'a4756a3c3b80249dd74c1771cc665196') in 0.0342204 seconds
-[Worker3] Imported GUID: 33b85920f04b6b147bbfe5050ca5ad95 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Bucket.mat - Importer: PreviewImporter -> (ImportResultId: 'dd02dbea2415d23bb424db77f90ebd6b') in 0.037119 seconds
-[Worker2] Imported GUID: 8b006938b8455d1448418e1c6b060e01 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Cloth.mat - Importer: PreviewImporter -> (ImportResultId: '46e6d28e9bbbe19b902c81b57b47b234') in 0.0263083 seconds
-[Worker3] Imported GUID: 99b3a4888702c0a4bbb0600894cd8f14 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Tent_Wood.mat - Importer: PreviewImporter -> (ImportResultId: 'e1062bb54b084da869e6b54c05f6c3b2') in 0.0255951 seconds
-[Worker2] Imported GUID: b79f8adc2ad3fad4592c90b8bfec1673 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Old_Table.mat - Importer: PreviewImporter -> (ImportResultId: '27e3b76d66f2ac84132fbeb11e613229') in 0.0316858 seconds
-[Worker3] Imported GUID: fae0f597145a3f44e957fdca937809f3 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_03.mat - Importer: PreviewImporter -> (ImportResultId: 'c6963f567dfe013b074121215956e202') in 0.0311193 seconds
-[Worker3] Imported GUID: 8c7c71b9659a6404fb5759c0c88245a2 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Floor.mat - Importer: PreviewImporter -> (ImportResultId: 'c1d8064b07ff3dc019a78cc5ad68f2ac') in 0.0195901 seconds
-[Worker2] Imported GUID: 9356f583545f31c409ceb51b01a9bf0b - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Handcart_Rope.mat - Importer: PreviewImporter -> (ImportResultId: '259f0337bfda6f38b57cd7d680f0c67a') in 0.0293727 seconds
-[Worker3] Imported GUID: 9001a0a52efafcc41bcde1d68dba6bda - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Wooden_Pallette.mat - Importer: PreviewImporter -> (ImportResultId: 'f5a0510c93cbf067d88e7cef330405a2') in 0.0356662 seconds
-[Worker2] Imported GUID: 8d04bdc4cf76d914e8cda51c415836c0 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Crate_02.mat - Importer: PreviewImporter -> (ImportResultId: '5407c7850361ee4ed6e832e563b5eb9c') in 0.0943751 seconds
-[Worker5] Imported GUID: 755320d19a02dd2498542ed475d50a5a - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Clay_Pot.mat - Importer: PreviewImporter -> (ImportResultId: '8c61014b6ffe23c1b25d9d93d45b963d') in 0.4976605 seconds
-[Worker4] Imported GUID: 530db82db7c1d45498ca86ba1ace744c - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Materials/Barrel.mat - Importer: PreviewImporter -> (ImportResultId: 'ab54c97bfcc44c4f0c14eeee48a188b6') in 0.5032985 seconds
-Unloading 39 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (76.4 KB). Loaded Objects now: 36378.
-Memory consumption went from 1.20 GB to 1.20 GB.
-Total: 16.728000 ms (FindLiveObjects: 2.798900 ms CreateObjectMapping: 1.513100 ms MarkObjects: 12.318200 ms  DeleteObjects: 0.096900 ms)
-
-Asset Pipeline Refresh (id=5a692f0740a340146aadd51dd1939e4f): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=8f5f9c7bc2d5a174d885cd48c72a8b4e): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
--- Listing OpenCL platforms(s) --
- * OpenCL platform 0
-	PROFILE = FULL_PROFILE
-	VERSION = OpenCL 3.0 CUDA 13.5.49
-	NAME = NVIDIA CUDA
-	VENDOR = NVIDIA Corporation
- * OpenCL platform 1
-	PROFILE = FULL_PROFILE
-	VERSION = OpenCL 2.1 AMD-APP (3652.0)
-	NAME = AMD Accelerated Parallel Processing
-	VENDOR = Advanced Micro Devices, Inc.
--- Listing OpenCL device(s) --
- * OpenCL platform 0, device 0 
-	DEVICE_TYPE = 4
-	DEVICE_NAME = NVIDIA GeForce RTX 4070 SUPER
-	DEVICE_VENDOR = NVIDIA Corporation
-	DEVICE_VERSION = OpenCL 3.0 CUDA
-	DRIVER_VERSION = 621.24
-	DEVICE_MAX_COMPUTE_UNITS = 56
-	DEVICE_MAX_CLOCK_FREQUENCY = 2640
-	CL_DEVICE_MAX_CONSTANT_BUFFER_SIZE = 65536
-	CL_DEVICE_HOST_UNIFIED_MEMORY = false
-	CL_DEVICE_MAX_MEM_ALLOC_SIZE = 3219521536
-	DEVICE_GLOBAL_MEM_SIZE = 12878086144
- * OpenCL platform 1, device 0 
-	DEVICE_TYPE = 4
-	DEVICE_NAME = gfx1036
-	DEVICE_VENDOR = Advanced Micro Devices, Inc.
-	DEVICE_VERSION = OpenCL 2.0 AMD-APP (3652.0)
-	DRIVER_VERSION = 3652.0 (PAL,LC)
-	DEVICE_MAX_COMPUTE_UNITS = 1
-	DEVICE_MAX_CLOCK_FREQUENCY = 2200
-	CL_DEVICE_MAX_CONSTANT_BUFFER_SIZE = 32320848691
-	CL_DEVICE_HOST_UNIFIED_MEMORY = true
-	CL_DEVICE_MAX_MEM_ALLOC_SIZE = 32320848691
-	DEVICE_GLOBAL_MEM_SIZE = 38561398784
-	CL_DEVICE_BOARD_NAME_AMD = AMD Radeon(TM) Graphics
-Asset Pipeline Refresh (id=34d4d1f33efffe54d88bd7580e1d086a): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=a7b246fa1321c0f48ab63c424cceeae5): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=be186db49fe2dee41910972a8187ca25): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Loaded scene 'Library/Unused/8a2a409dbd77be542a0803aa78c96838'
-	Deserialize:            0.203 ms
-	Integration:            0.089 ms
+Loaded scene 'Library/Unused/44b3baf886db4dc499fcd3c3315a4fdf'
+	Deserialize:            0.168 ms
+	Integration:            0.080 ms
 	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.306 ms
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 19 unused Assets / (64.6 KB). Loaded Objects now: 36494.
-Memory consumption went from 1.22 GB to 1.22 GB.
-Total: 17.885400 ms (FindLiveObjects: 2.773000 ms CreateObjectMapping: 1.388300 ms MarkObjects: 13.637500 ms  DeleteObjects: 0.085600 ms)
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   0.259 ms
+Unloading 11 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8 unused Assets / (3.5 KB). Loaded Objects now: 36380.
+Memory consumption went from 1.39 GB to 1.39 GB.
+Total: 17.161200 ms (FindLiveObjects: 2.824800 ms CreateObjectMapping: 1.396400 ms MarkObjects: 12.869700 ms  DeleteObjects: 0.069800 ms)
 
+Importing 'GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab' with importer (PrefabImporter)
+Imported 'GUID: 21c260b7e07b9054fbb816bc944be079' -> (Import Result ID: '48f39ef0534a5087f25702e0f93f2fb7') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=bcc9648f5b0966a2e12f3303959452a5 DependenciesID=ff6f2b165d844388111405448a7105c4 StaticDependenciesID=2dd3d8af69a686bf5334f82604197c30 
+Asset Pipeline Refresh (id=bafa4a37d8b298f459dd2acb2416bbcd): Total: 0.087 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter -> (ImportResultId: 'efbd9616aa498616c3b84e5156404f28') in 0.042075 seconds
+[Worker0] Imported GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4c29b0f3c30776ff5e35d66f0b52b2a7') in 0.0241592 seconds
 Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3 unused Assets / (4.5 KB). Loaded Objects now: 36510.
-Memory consumption went from 1.22 GB to 1.22 GB.
-Total: 18.082300 ms (FindLiveObjects: 3.136100 ms CreateObjectMapping: 1.600700 ms MarkObjects: 13.277900 ms  DeleteObjects: 0.066900 ms)
+Unloading 16 unused Assets / (5.3 KB). Loaded Objects now: 36394.
+Memory consumption went from 1.38 GB to 1.38 GB.
+Total: 17.542400 ms (FindLiveObjects: 2.922500 ms CreateObjectMapping: 1.554600 ms MarkObjects: 12.986400 ms  DeleteObjects: 0.078200 ms)
 
-Loaded scene 'Library/Unused/25b7bec95ee9e26449e52e880229b2ab'
-	Deserialize:            0.266 ms
-	Integration:            0.098 ms
+Asset Pipeline Refresh (id=f143e6d87e09a644f8b4f981ba1d7dae): Total: 0.014 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Loaded scene 'Library/Unused/ef074a2277a1aeb4a9fc79f05f1c7be4'
+	Deserialize:            0.173 ms
+	Integration:            0.091 ms
 	Integration of assets:  0.001 ms
 	Thread Wait Time:       0.013 ms
-	Total Operation Time:   0.378 ms
-Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8 unused Assets / (3.5 KB). Loaded Objects now: 36502.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 16.848000 ms (FindLiveObjects: 2.829200 ms CreateObjectMapping: 1.406300 ms MarkObjects: 12.540200 ms  DeleteObjects: 0.071700 ms)
+	Total Operation Time:   0.278 ms
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8 unused Assets / (3.5 KB). Loaded Objects now: 36380.
+Memory consumption went from 1.38 GB to 1.38 GB.
+Total: 17.783900 ms (FindLiveObjects: 2.986800 ms CreateObjectMapping: 1.436100 ms MarkObjects: 13.277800 ms  DeleteObjects: 0.081900 ms)
 
-Asset Pipeline Refresh (id=1e3b73d16bf697b4bba4892ef1dd9192): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4 unused Assets / (4.7 KB). Loaded Objects now: 36502.
-Memory consumption went from 1.21 GB to 1.21 GB.
-Total: 16.991900 ms (FindLiveObjects: 3.167600 ms CreateObjectMapping: 1.542700 ms MarkObjects: 12.212100 ms  DeleteObjects: 0.069000 ms)
+Importing 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab' with importer (PrefabImporter)
+Imported 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf' -> (Import Result ID: '43ac8d844fff0e92c2246ad514614e25') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=27b838380e3d9c3be8754b69b27951a6 DependenciesID=fd0901b466cbd1776de1d6c1540c61b5 StaticDependenciesID=7647168a6e906c894f935e2f8678c9cf 
+Refreshing native plugins compatible for Editor in 2.09 ms, found 4 plugins.
+Asset Pipeline Refresh (id=e83b4495de2b9a64b9dd1d744b247809): Total: 0.084 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter -> (ImportResultId: '905d2de1e43c8041e9803f87b5c29b47') in 0.0432112 seconds
+[Worker0] Imported GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6cbb785e33abde06552e7bf0aa9dcf45') in 0.0130472 seconds
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (4.5 KB). Loaded Objects now: 36394.
+Memory consumption went from 1.39 GB to 1.39 GB.
+Total: 18.148700 ms (FindLiveObjects: 2.874000 ms CreateObjectMapping: 1.532800 ms MarkObjects: 13.665100 ms  DeleteObjects: 0.076200 ms)
 
-MonoPathRemapper: Attempts to remap: 48278; Successful remaps: 19014
+Asset Pipeline Refresh (id=d20b34cf1f3796c44b61204f7d88c7b4): Total: 0.014 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.356 seconds
+Domain Reload Profiling: 2293ms
+	BeginReloadAssembly (725ms)
+		DisableScriptedObjects (128ms)
+		CreateAndSetChildDomain (463ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (141ms)
+		LoadAssemblies (100ms)
+		AnalyzeDomain (25ms)
+			TypeCache.Refresh (5ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (1356ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (61ms)
+			ProcessInitializeOnLoadAttributes (292ms)
+			ProcessInitializeOnLoadMethodAttributes (145ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (515ms)
+No restricted APIs configured; Validation skipped.
+Checking 23 assemblies for restricted APIs found 0 usage(s) in 3 ms
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineGlobalSettings.cs:260)
+UnityEditor.Rendering.Universal.UniversalRenderPipelineGlobalSettingsPostprocessor:OnPostprocessAllAssets (string[],string[],string[],string[],bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Editor/AssetPostProcessors/UniversalRenderPipelineGlobalSettingsPostprocessor.cs:14)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.AssetPostprocessingInternal:InvokeMethod (System.Reflection.MethodInfo,object[])
+UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],string[],string[],string[],bool)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+
+Asset Pipeline Refresh (id=00039f4a66a898f45a7de063f10af7dd): Total: 3.574 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1610 ms
+		Asset DB Callback time: managed=581 ms, native=394 ms
+		Scripting: domain reloads=1, domain reload time=984 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1401, non-scripts=2811
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.794ms
+	ApplyChangesToAssetFolders: 0.334ms
+	Collect global state as custom dependencies: 2.465ms
+	ProcessAssetsWithTransientArtifactChanges: 131.060ms
+	CategorizeAssets: 39.402ms
+	CompileScripts: 1.539ms
+	ImportOutOfDateAssets: 1393.104ms (1369.939ms without children)
+		CollectScriptTypesHashes: 6.323ms
+		ReloadNativeAssets: 1.035ms
+		UnloadImportedAssets: 1.270ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.399ms
+		ImportSchedulerStart: 20.442ms
+	PostProcessAllAssets: 965.559ms
+		AssemblyValidation.PostprocessAllAssets 15.340ms
+		PostprocessAssetsUpdateCachedIcon 13.403ms
+		PostProcessCallbackCreateDeferredMaterials 12.081ms
+		ShaderAssetModifiedCallback 6.831ms
+		ComputeShaderImportPostprocess 5.867ms
+		RaytracingShaderImportPostprocess 5.809ms
+		SpeedTreeImporter.PostprocessAllAssets 3.750ms
+		BlockShaderImporter.PostprocessAllAssets 2.658ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.204ms
+		XRBuildSystem.XRAssetImported 0.545ms
+		MonoPostProcessAllAssets: 579.676ms
+			SyncVS.PostprocessSyncProject 208.879ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 123.903ms
+			PostProcessor.OnPostprocessAllAssets 32.516ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 30.711ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 24.426ms
+			AssetPostprocessor.OnPostprocessAllAssets 24.062ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 23.948ms
+			MaterialPostprocessor.OnPostprocessAllAssets 23.360ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 14.565ms
+			AssetChangedListener.OnPostprocessAllAssets 10.249ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 9.587ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.411ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 4.391ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 3.706ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.578ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.357ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.771ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.719ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.505ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.393ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.307ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.252ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.233ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.229ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.216ms
+			AssetEvents.OnPostprocessAllAssets 0.213ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.212ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.178ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.119ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.112ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.097ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.084ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.079ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 10.612ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.097ms
+	UnloadStreamsBegin: 1.874ms
+	PersistCurrentRevisions: 0.074ms
+	GenerateScriptTypeHashes: 2.888ms
+	GenerateScriptTypeSerializationHashes: 5.123ms
+	Untracked: 1014.622ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            124.413 ms
+	Integration:            687.067 ms
+	Integration of assets:  0.047 ms
+	Thread Wait Time:       -0.028 ms
+	Total Operation Time:   811.499 ms
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineGlobalSettings.cs:260)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:EnsureGlobalSettings () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:774)
+UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline ()
+UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline (UnityEngine.Rendering.RenderPipelineAsset)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEngine.Camera:Render ()
+MinimapCamera:LateUpdate () (at Assets/Scripts/MinimapCamera.cs:75)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Market items: 9
+On the ground: 0
+Time: 0.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 20
+On the ground: 0
+Time: 0.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 30
+On the ground: 0
+Time: 0.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 40
+On the ground: 0
+Time: 1.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 49
+On the ground: 0
+Time: 1.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 61
+On the ground: 0
+Time: 1.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 71
+On the ground: 0
+Time: 1.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 81
+On the ground: 0
+Time: 2.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 93
+On the ground: 8
+Time: 2.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 106
+On the ground: 16
+Time: 2.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 116
+On the ground: 28
+Time: 3.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 123
+On the ground: 35
+Time: 3.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 136
+On the ground: 47
+Time: 3.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 145
+On the ground: 56
+Time: 3.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 158
+On the ground: 64
+Time: 4.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 169
+On the ground: 72
+Time: 4.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 182
+On the ground: 81
+Time: 4.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 194
+On the ground: 94
+Time: 5.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 99
+Time: 5.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 101
+Time: 5.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 100
+Time: 5.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 194
+On the ground: 102
+Time: 6.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 102
+Time: 6.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 104
+Time: 6.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 97
+Time: 7.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 100
+Time: 7.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 100
+Time: 7.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 100
+Time: 7.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 193
+On the ground: 95
+Time: 8.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 203
+On the ground: 98
+Time: 8.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 194
+On the ground: 97
+Time: 8.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 95
+Time: 9.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 194
+On the ground: 97
+Time: 9.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 101
+Time: 9.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 98
+Time: 9.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 96
+Time: 10.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 95
+Time: 10.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 195
+On the ground: 103
+Time: 10.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 94
+Time: 11.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 98
+Time: 11.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 97
+Time: 11.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 104
+Time: 11.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 102
+Time: 12.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 201
+On the ground: 104
+Time: 12.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 201
+On the ground: 103
+Time: 12.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 203
+On the ground: 97
+Time: 12.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 98
+Time: 13.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 100
+Time: 13.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 101
+Time: 13.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 95
+Time: 14.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 100
+Time: 14.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 98
+Time: 14.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 98
+Time: 15.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 101
+Time: 15.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 99
+Time: 15.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 103
+Time: 15.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 99
+Time: 16.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 101
+Time: 16.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 195
+On the ground: 95
+Time: 16.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 97
+Time: 17.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 97
+Time: 17.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 203
+On the ground: 103
+Time: 17.8 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 99
+Time: 18.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 96
+Time: 18.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 96
+Time: 18.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 195
+On the ground: 94
+Time: 19.1 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 197
+On the ground: 98
+Time: 19.4 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 100
+Time: 19.6 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 196
+On the ground: 96
+Time: 19.9 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 201
+On the ground: 96
+Time: 20.2 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 200
+On the ground: 94
+Time: 20.5 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 202
+On the ground: 92
+Time: 20.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 199
+On the ground: 94
+Time: 21.0 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 198
+On the ground: 96
+Time: 21.3 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Market items: 193
+On the ground: 92
+Time: 21.7 s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MarketHUD:Update () (at Assets/Scripts/MarketHUD.cs:46)
+
+(Filename: Assets/Scripts/MarketHUD.cs Line: 46)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            98.261 ms
+	Integration:            313.739 ms
+	Integration of assets:  0.036 ms
+	Thread Wait Time:       -0.023 ms
+	Total Operation Time:   412.014 ms
+Unloading 6026 unused Assets / (8.7 MB). Loaded Objects now: 36243.
+Memory consumption went from 1.68 GB to 1.67 GB.
+Total: 26.462700 ms (FindLiveObjects: 3.098900 ms CreateObjectMapping: 2.672000 ms MarkObjects: 18.656400 ms  DeleteObjects: 2.034600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.Rendering.RenderPipelineResourcesEditorUtils:TryReloadContainedNullFields (UnityEngine.Rendering.IRenderPipelineResources)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:UpdateRenderPipelineGlobalSettings (UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager/RenderPipelineGraphicsSettingsInfo,UnityEngine.Rendering.RenderPipelineGlobalSettings,bool&,UnityEngine.Rendering.IRenderPipelineGraphicsSettings&)
+UnityEditor.Rendering.Settings.RenderPipelineGraphicsSettingsManager:PopulateRenderPipelineGraphicsSettings (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset (System.Type,UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEditor.Rendering.EditorGraphicsSettings:SetRenderPipelineGlobalSettingsAsset<UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.RenderPipelineGlobalSettings)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool,System.Exception&) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:138)
+UnityEngine.Rendering.RenderPipelineGlobalSettingsUtils:TryEnsure<UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings, UnityEngine.Rendering.Universal.UniversalRenderPipeline> (UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings&,string,bool) (at ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs:90)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings:Ensure (bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineGlobalSettings.cs:260)
+UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:EnsureGlobalSettings () (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Data/UniversalRenderPipelineAsset.cs:774)
+UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline ()
+UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline (UnityEngine.Rendering.RenderPipelineAsset)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
+
+Reduced additional punctual light shadows resolution by 8 to make 144 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEngine.Rendering.Universal.Internal.AdditionalLightsShadowCasterPass:Setup (UnityEngine.Rendering.Universal.UniversalRenderingData,UnityEngine.Rendering.Universal.UniversalCameraData,UnityEngine.Rendering.Universal.UniversalLightData,UnityEngine.Rendering.Universal.UniversalShadowData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs:417)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnBeforeRendering (UnityEngine.Rendering.RenderGraphModule.RenderGraph) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:761)
+UnityEngine.Rendering.Universal.UniversalRenderer:OnRecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRendererRenderGraph.cs:655)
+UnityEngine.Rendering.Universal.ScriptableRenderer:RecordRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/ScriptableRenderer.cs:936)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RecordAndExecuteRenderGraph (UnityEngine.Rendering.RenderGraphModule.RenderGraph,UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.ScriptableRenderer,UnityEngine.Rendering.CommandBuffer,UnityEngine.Camera) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipelineRenderGraph.cs:27)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCamera (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Rendering.Universal.UniversalCameraData) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:1003)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,UnityEngine.Rendering.Universal.UniversalAdditionalCameraData&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:832)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:RenderSingleCameraInternal (UnityEngine.Rendering.ScriptableRenderContext,UnityEngine.Camera,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:807)
+UnityEngine.Rendering.Universal.UniversalRenderPipeline:Render (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/UniversalRenderPipeline.cs:624)
+UnityEngine.Rendering.RenderPipeline:InternalRender (UnityEngine.Rendering.ScriptableRenderContext,System.Collections.Generic.List`1<UnityEngine.Camera>)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal (UnityEngine.Rendering.RenderPipelineAsset,intptr,object,Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle)
+UnityEditor.Handles:Internal_DrawCameraWithGrid (UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters&,bool,bool)
+UnityEditor.Handles:DrawCameraImpl (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,bool,UnityEditor.DrawGridParameters,bool,bool,bool,UnityEngine.GameObject[])
+UnityEditor.Handles:DrawCameraStep1 (UnityEngine.Rect,UnityEngine.Camera,UnityEditor.DrawCameraMode,UnityEditor.DrawGridParameters,bool,bool)
+UnityEditor.SceneView:DoDrawCamera (UnityEngine.Rect,UnityEngine.Rect,bool&)
+UnityEditor.SceneView:DoOnGUI ()
+UnityEditor.SceneView:OnSceneGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,System.Nullable`1<UnityEngine.Rect>,UnityEngine.Vector2,single,bool,UnityEngine.UIElements.TextureSlotCount,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderSingleTree (UnityEngine.UIElements.UIR.RenderTree,UnityEngine.RenderTexture,UnityEngine.RectInt,UnityEngine.Rect)
+UnityEngine.UIElements.UIR.RenderTreeManager:RenderRootTree ()
+UnityEngine.UIElements.UIRRepaintUpdater:Render ()
+UnityEngine.UIElements.BaseVisualElementPanel:Render ()
+UnityEngine.UIElements.Panel:Render ()
+UnityEditor.UIElements.EditorEventDispatchUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.Event)
+UnityEditor.UIElements.DefaultWindowBackend:ProcessEvent (UnityEngine.Event)
+UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
+
+Asset Pipeline Refresh (id=c854890c9598d7441a8220d6606b5a7b): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=9e150b1413661b24ea993d9ed167692b): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 48041; Successful remaps: 19016
 Serialized file version minimum: 23, current 23
 [LAYOUT] About to save layout C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/Ryan/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
@@ -672,12 +1995,8 @@ Lingering sessions upon destruction of worker manager
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000004828, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000004828, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 5204
+debugger-agent: Unable to listen on 5040
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797533599620,"processId":41832,"allocatedMemory":53872255,"memoryLabels":[{"Default":234662},{"Permanent":15516},{"NewDelete":67509},{"Thread":4215416},{"Manager":824872},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":870861},{"Material":24},{"GfxDevice":88656},{"GfxThread":30720},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":154880},{"Input":45280},{"JobScheduler":256},{"TextLib":31702},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1609004},{"BaseObject":1621960},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":129395},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10080},{"StaticString":3808},{"Utility":2675058},{"Curl":1436},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7208},{"WebRequest":11897},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33094460},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":1320168},{"CoreStats":13688},{"Identifiers":6768},{"Gui":806782},{"EditorUtility":416136},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5049538},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36298},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3478},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797537609647,"processId":39468,"allocatedMemory":54045341,"memoryLabels":[{"Default":237313},{"Permanent":15516},{"NewDelete":72325},{"Thread":4328056},{"Manager":825000},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":870669},{"Material":24},{"GfxDevice":82904},{"GfxThread":368640},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":217888},{"Input":45280},{"JobScheduler":256},{"TextLib":32548},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1656692},{"BaseObject":1622024},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":126386},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10007},{"StaticString":3808},{"Utility":2675058},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":6920},{"WebRequest":10915},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33061736},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":991168},{"CoreStats":13688},{"Identifiers":6768},{"Gui":852703},{"EditorUtility":349440},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5049578},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36298},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3478},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}

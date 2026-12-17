@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T18:44:53.5623063Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T18:54:12.533704Z"
 Process architecture: x64
-Date: 2026-12-17T18:44:53Z
+Date: 2026-12-17T18:54:12Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Opt
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-54995
+62950
 -parentPid
-41832
+39468
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -85,12 +85,12 @@ C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Opt
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [38128]  Target information:
+Player connection [38056]  Target information:
 
-Player connection [38128]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 3272574926 [EditorId] 3272574926 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [38056]  * "[IP] 192.168.1.14 [Port] 0 [Flags] 2 [Guid] 3523442842 [EditorId] 3523442842 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [38128] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [38128] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [38056] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [38056] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -102,7 +102,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 4.93 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
@@ -121,7 +121,7 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56592
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56196
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Error: HandshakeResponse reported an error:
@@ -129,21 +129,21 @@ Begin MonoManager ReloadAssembly
 	ResponseStatus: Unsupported protocol version '1.18.3'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
 [Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T18:44:54.3882686Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 38972, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9" at "2026-12-17T18:54:13.2177637Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 44928, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              ad1feb005d114a74b3ba907760285809
-  Correlation Id:          9d5d43f88659e618b53d9940c5b90b37
-  External correlation Id: 9191663159196800161
+  Session Id:              b2c0f7d9e57c4d249daa5e56683ffc74
+  Correlation Id:          e7a22969e8b28f8d6b61e7c62a2f0e61
+  External correlation Id: 6386401926306081501
   Machine Id:              hy/dr2e6vzQ/jEohCM/MHZFrOUM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Ryan-6000.5.9" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T18:44:54.3937732Z"
-[Licensing::Module] Licensing Background thread has ended after 0.83s
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan-6000.5.9-notifications" at "2026-12-17T18:54:13.2224633Z"
+[Licensing::Module] Licensing Background thread has ended after 0.69s
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001888 seconds.
+Registered in 0.003162 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -151,22 +151,22 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.449 seconds
-Domain Reload Profiling: 886ms
-	BeginReloadAssembly (120ms)
-	RebuildCommonClasses (4ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (53ms)
-	LoadAllAssembliesAndSetupDomain (246ms)
-		LoadAssemblies (114ms)
-		AnalyzeDomain (172ms)
-			TypeCache.Refresh (170ms)
-				TypeCache.ScanAssembly (153ms)
-	FinalizeReload (450ms)
+- Finished resetting the current domain, in  0.458 seconds
+Domain Reload Profiling: 894ms
+	BeginReloadAssembly (121ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (82ms)
+	LoadAllAssembliesAndSetupDomain (210ms)
+		LoadAssemblies (117ms)
+		AnalyzeDomain (149ms)
+			TypeCache.Refresh (147ms)
+				TypeCache.ScanAssembly (136ms)
+	FinalizeReload (459ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (78ms)
-			ProcessInitializeOnLoadMethodAttributes (210ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (107ms)
+			ProcessInitializeOnLoadMethodAttributes (198ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -193,160 +193,225 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 2.55 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.17 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.725 seconds
-Domain Reload Profiling: 1392ms
-	BeginReloadAssembly (165ms)
+- Finished resetting the current domain, in  0.703 seconds
+Domain Reload Profiling: 1443ms
+	BeginReloadAssembly (167ms)
 		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (29ms)
+		CreateAndSetChildDomain (30ms)
 	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (56ms)
-	LoadAllAssembliesAndSetupDomain (421ms)
-		LoadAssemblies (187ms)
-		AnalyzeDomain (221ms)
-			TypeCache.Refresh (139ms)
-				TypeCache.ScanAssembly (126ms)
-			BuildScriptInfoCaches (78ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (726ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (471ms)
+		LoadAssemblies (202ms)
+		AnalyzeDomain (246ms)
+			TypeCache.Refresh (148ms)
+				TypeCache.ScanAssembly (132ms)
+			BuildScriptInfoCaches (91ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (704ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (94ms)
-			ProcessInitializeOnLoadAttributes (270ms)
-			ProcessInitializeOnLoadMethodAttributes (93ms)
-			AfterProcessingInitializeOnLoad (8ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (285ms)
+			ProcessInitializeOnLoadMethodAttributes (102ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.04 ms, found 4 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 6713 unused Assets / (5.5 MB). Loaded Objects now: 7697.
-Memory consumption went from 338.5 MB to 333.0 MB.
-Total: 10.302200 ms (FindLiveObjects: 0.888900 ms CreateObjectMapping: 1.671500 ms MarkObjects: 5.152000 ms  DeleteObjects: 2.587700 ms)
+Unloading 6713 unused Assets / (6.3 MB). Loaded Objects now: 7697.
+Memory consumption went from 338.5 MB to 332.2 MB.
+Total: 11.164400 ms (FindLiveObjects: 1.066700 ms CreateObjectMapping: 2.150100 ms MarkObjects: 5.212200 ms  DeleteObjects: 2.733100 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.45 ms, found 4 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7697.
 Memory consumption went from 331.1 MB to 328.5 MB.
-Total: 6.356100 ms (FindLiveObjects: 0.366100 ms CreateObjectMapping: 0.525800 ms MarkObjects: 4.935200 ms  DeleteObjects: 0.527800 ms)
+Total: 6.460400 ms (FindLiveObjects: 0.419400 ms CreateObjectMapping: 0.559600 ms MarkObjects: 4.994200 ms  DeleteObjects: 0.486500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.07 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7697.
+Memory consumption went from 334.1 MB to 331.5 MB.
+Total: 5.671100 ms (FindLiveObjects: 0.394700 ms CreateObjectMapping: 0.518200 ms MarkObjects: 4.252300 ms  DeleteObjects: 0.505100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:44:58.401715Z
-  Time since last request: 10051.33459360000052 seconds.
-  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '8021768b7ef726f4999b8ac05c91cc16') in 0.154 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dafd01aad7103a06cdcfe33f4cf5d172 DependenciesID=826dce44b0f9a59c263c5e3b11da5094 StaticDependenciesID=68436ddf3050748773f678f7731630b2 
+  Time of request: 2026-12-17T19:56:33.5439086Z
+  Time since last request: 14346.47678740000083 seconds.
+  importAddress: GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: 'e841f9609ff6c6c06aae981795f3b096') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e26b151a78972ff676c61d871820914 DependenciesID=d913f7b7726d116fb245bb90718cfb9b StaticDependenciesID=9ab978246150d747164660f10213ae53 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 16
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:56.8512274Z
-  Time since last request: 58.2864021 seconds.
+  Time of request: 2026-12-17T19:56:33.6351867Z
+  Time since last request: 0.0000737 seconds.
   importAddress: GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter
 Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: '5483797a2b6af2b9a615aea751f98b06') in 0.417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18ba7cd89e3db82141a0fe6d674405a1 DependenciesID=202681cb55bf3fa02e7f55ab1495e9d6 StaticDependenciesID=f0924d0b4a0ec1db2011dcfbdbfd5693 
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: '10067440856a28f219593f1571fcb867') in 0.353 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18ba7cd89e3db82141a0fe6d674405a1 DependenciesID=fecda579256f70323c4976c4f87c4b04 StaticDependenciesID=4fdbf5ecc0cdd6cd3888797febd01834 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 22
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.2793252Z
-  Time since last request: 0.0000219 seconds.
-  importAddress: GUID: b6fbaeccd19f21c40889e95f3a89ebb4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_1.prefab - Importer: PreviewImporter
-Importing 'GUID: b6fbaeccd19f21c40889e95f3a89ebb4 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: b6fbaeccd19f21c40889e95f3a89ebb4' -> (Import Result ID: '8e64291b88246e3e6cf19e6c65969385') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e0dcca05728dd5abfb9a0d54d3f670f DependenciesID=359036a7367351a016cb1acbdcc9beb5 StaticDependenciesID=0fdcaaaa4a6e92a98638e8813a96a4d1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 26
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-17T18:45:57.3058128Z
-  Time since last request: 0.0002277 seconds.
-  importAddress: GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab - Importer: PreviewImporter
-Importing 'GUID: af11ffc6d3728d04f8f229c2ad869ae5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Folding_Ladder.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: af11ffc6d3728d04f8f229c2ad869ae5' -> (Import Result ID: '44e15f7603ae8ce2fdfaa0ed77e2da0b') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=41cf7ba4cf54e142417372352ed588bf DependenciesID=488a6924fdd216b8bb958eb7800c4404 StaticDependenciesID=0721f137452960fdde59e917ffded688 
+  Time of request: 2026-12-17T19:56:35.9609225Z
+  Time since last request: 1.963892 seconds.
+  importAddress: GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: 'aa92d441ab21f47f67c4382061f923f4') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18ba7cd89e3db82141a0fe6d674405a1 DependenciesID=ac92442b23eeb5fe6c4f8e51c520cbc6 StaticDependenciesID=feb821f1d2d3ae3b574ae8c2f42dd73c 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 21
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.4402123Z
-  Time since last request: 0.0000752 seconds.
-  importAddress: GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter
-Importing 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf' -> (Import Result ID: '8668d10e5f00c553a214ca6e1d7da7d1') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f8b93e2c7226a1a3b537d4cac8b8d61 DependenciesID=37ce4f51fd4ec3e2d1da5ad1594545d3 StaticDependenciesID=4d92b85f8ad50ba3da1bea97c2dc8770 
+  Time of request: 2026-12-17T19:56:36.9306628Z
+  Time since last request: 0.9432195 seconds.
+  importAddress: GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0e80c954bcd3f9848b6651758ebca929 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Barrel 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0e80c954bcd3f9848b6651758ebca929' -> (Import Result ID: '589c8640d767b79599dda73dc995dfd8') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de17fab8d521bc22938b10561b7b91c4 DependenciesID=9eb499ffeed1730242d04608f685992d StaticDependenciesID=31a4d8cb0c8597410d4f4b9217083f12 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.34 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7820.
+Memory consumption went from 362.3 MB to 359.7 MB.
+Total: 7.255300 ms (FindLiveObjects: 0.425300 ms CreateObjectMapping: 0.600900 ms MarkObjects: 5.706800 ms  DeleteObjects: 0.521300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.4634525Z
-  Time since last request: 0.0000796 seconds.
-  importAddress: GUID: f51e96ef4b172374981b5a6f01ac58aa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_4.prefab - Importer: PreviewImporter
-Importing 'GUID: f51e96ef4b172374981b5a6f01ac58aa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_4.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: f51e96ef4b172374981b5a6f01ac58aa' -> (Import Result ID: '7e87e73044485aba95f7b409c6384c38') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3dde53d53f71ffd09d73da915456bcc1 DependenciesID=5b7f3248929fb887ded89eacd48a36fb StaticDependenciesID=c160ad1af9e0bc01d18de162f3979a62 
+  Time of request: 2026-12-17T19:57:03.4394269Z
+  Time since last request: 26.4971958 seconds.
+  importAddress: GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 19038c810d8f90f41be693e741d27dab' -> (Import Result ID: 'db78b2b2dc56fd1c7623dc6a041fc373') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dce70dfaf21fe2ef0ea380d8d512cb1e DependenciesID=1b8234e9b47fbc0c446ab1170256fac5 StaticDependenciesID=02bc69d959ecc3648624dd8b3a49ee4f 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.13 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7820.
+Memory consumption went from 365.4 MB to 362.8 MB.
+Total: 6.702200 ms (FindLiveObjects: 0.414400 ms CreateObjectMapping: 0.514800 ms MarkObjects: 5.298600 ms  DeleteObjects: 0.473900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.4850449Z
-  Time since last request: 0.0001727 seconds.
+  Time of request: 2026-12-17T19:57:18.9958013Z
+  Time since last request: 15.5449968 seconds.
   importAddress: GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter
 Importing 'GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 21c260b7e07b9054fbb816bc944be079' -> (Import Result ID: 'f41139b284d4d8552cc54df06edfd50d') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8dcfeef1030b2ae4a1e86f8d0b83ca5a DependenciesID=017527e58df931491ba1bfac9f0dba41 StaticDependenciesID=a896d3c2ea05d11e2c6277ac7788274f 
+Imported 'GUID: 21c260b7e07b9054fbb816bc944be079' -> (Import Result ID: 'efbd9616aa498616c3b84e5156404f28') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8dcfeef1030b2ae4a1e86f8d0b83ca5a DependenciesID=55af32256e7b49014c238b2c36187690 StaticDependenciesID=7e51459f24b18b434ba22c5934fef21a 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 13
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.506699Z
-  Time since last request: 0.0000661 seconds.
-  importAddress: GUID: dcdc9ed1a56113a44baec140c1279ddc - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Pot.prefab - Importer: PreviewImporter
-Importing 'GUID: dcdc9ed1a56113a44baec140c1279ddc - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay Pot.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: dcdc9ed1a56113a44baec140c1279ddc' -> (Import Result ID: 'c2fa23474179e80304e66f0389889255') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b810c07b61a91951215aff44364cde36 DependenciesID=322fa9ce20d12c0ed262d403f90fbd0d StaticDependenciesID=295c75e24cbdc774db9f98d1f3faf06e 
+  Time of request: 2026-12-17T19:57:19.8201844Z
+  Time since last request: 0.7819944 seconds.
+  importAddress: GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 21c260b7e07b9054fbb816bc944be079 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden Box 01.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 21c260b7e07b9054fbb816bc944be079' -> (Import Result ID: '4c29b0f3c30776ff5e35d66f0b52b2a7') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5dd7b28f764c46452c3d9895390e58b2 DependenciesID=a1f046437affa0a60f592444291343fd StaticDependenciesID=7f7531744121568673d87b4c3eb6b836 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 21
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.27 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 7820.
+Memory consumption went from 362.5 MB to 359.9 MB.
+Total: 6.776900 ms (FindLiveObjects: 0.401200 ms CreateObjectMapping: 0.542800 ms MarkObjects: 5.307900 ms  DeleteObjects: 0.523900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.5296006Z
-  Time since last request: 0.0000382 seconds.
-  importAddress: GUID: 38cb6faedc67b15499900d6713bdc3f5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_2.prefab - Importer: PreviewImporter
-Importing 'GUID: 38cb6faedc67b15499900d6713bdc3f5 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_2.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 38cb6faedc67b15499900d6713bdc3f5' -> (Import Result ID: '9424338f96e970be67eddee77fba3410') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56cb8f1a61b3b9ad4e93e2e51acd85b2 DependenciesID=f1e010d2e1937adb7ed9c619cfabaa99 StaticDependenciesID=a482f6eea4946c957c02e33721b7dcab 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 21
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-17T18:45:57.583199Z
-  Time since last request: 0.0000658 seconds.
-  importAddress: GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter
-Importing 'GUID: 19038c810d8f90f41be693e741d27dab - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Wooden_Bucket_1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 19038c810d8f90f41be693e741d27dab' -> (Import Result ID: 'ca740ef198c0f895380a170ddfa9983c') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=449e94884ac0bd0101bb0d1f8af92754 DependenciesID=3b01b6c5e8dd908c4f8871355d8b0e05 StaticDependenciesID=ca611a761169eeff3bfa0fa04ad2d0f6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 31
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-17T18:45:57.6072952Z
-  Time since last request: 0.0001199 seconds.
-  importAddress: GUID: d0878b909227cbd41b216a13a743e541 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay_Mug.prefab - Importer: PreviewImporter
-Importing 'GUID: d0878b909227cbd41b216a13a743e541 - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Clay_Mug.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d0878b909227cbd41b216a13a743e541' -> (Import Result ID: 'add251a5b3cb7cd4c65d8dde3dc327f8') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=409bdefacb27328a4bb6fa19df99475d DependenciesID=1510a23bf2169a709f55fb718184bb1d StaticDependenciesID=f66e378b3f7baccfe0c35f1d8e31e1e4 
+  Time of request: 2026-12-17T19:57:31.1806053Z
+  Time since last request: 11.3360314 seconds.
+  importAddress: GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter
+Importing 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf' -> (Import Result ID: '905d2de1e43c8041e9803f87b5c29b47') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f8b93e2c7226a1a3b537d4cac8b8d61 DependenciesID=ba9fadeccea048af0f171a198a8a540c StaticDependenciesID=e7b05d8d515f25f6357df3f8ac72a52e 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 14
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-17T18:45:57.6297155Z
-  Time since last request: 0.0000353 seconds.
-  importAddress: GUID: b2e08358eb70e1b418813a009e4d7bfa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_03.prefab - Importer: PreviewImporter
-Importing 'GUID: b2e08358eb70e1b418813a009e4d7bfa - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Crate_03.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: b2e08358eb70e1b418813a009e4d7bfa' -> (Import Result ID: '36a934b92c1a0a326c22532e6c43c8a8') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee05eb07a0a574ccce4558d1664569b7 DependenciesID=1c677913974a37c348957bcb9d9c5032 StaticDependenciesID=73c3f82236960acc0269fcac79e6080b 
+  Time of request: 2026-12-17T19:57:32.0041723Z
+  Time since last request: 0.7800391 seconds.
+  importAddress: GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf - Path: Assets/Medieval Props Pack 01/Universal Render Pipeline(URP)/Prefabs/Vase_5.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89408ea1e8e8f8d4d9d81f31489c6abf' -> (Import Result ID: '6cbb785e33abde06552e7bf0aa9dcf45') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b39454f4160c94a07e4babd31529e677 DependenciesID=0602f4c4940c1895c59062889093dd7c StaticDependenciesID=b2ae2683be2ebb3b0c1513c8fe6b8193 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <f61864b98d514a7796d400c6975fc870>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <f61864b98d514a7796d400c6975fc870>:0 
+
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.655 seconds
+Domain Reload Profiling: 1139ms
+	BeginReloadAssembly (198ms)
+		DisableScriptedObjects (17ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (61ms)
+	LoadAllAssembliesAndSetupDomain (204ms)
+		LoadAssemblies (178ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (655ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (203ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6711 unused Assets / (5.8 MB). Loaded Objects now: 7771.
+Memory consumption went from 364.1 MB to 358.4 MB.
+Total: 9.313100 ms (FindLiveObjects: 0.729200 ms CreateObjectMapping: 1.918900 ms MarkObjects: 4.281300 ms  DeleteObjects: 2.383300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting

@@ -1,32 +1,55 @@
 using UnityEngine;
 
-// Makes a prop glow warmer when the camera is close to it, like a shopkeeper's
-// stall lighting up as you walk past. MarketSetup adds this to props automatically.
+// Highlights props when the player gets close to them.
 public class PropHighlight : MonoBehaviour
 {
-    public float highlightRange = 15f;                  // how close the camera has to be
+    public float highlightRange = 15f; // how close the camera has to be
     public Color nearColour = new Color(1f, 0.85f, 0.6f);
     public Color farColour = Color.white;
 
-    public string status;                               // a description, shown in the Inspector
+    private Transform playerCamera;
+    private Renderer propRenderer;
+    private MaterialPropertyBlock properties;
+    private bool highlighted = false;
+
+    void Start()
+    {
+        // Find the camera once instead of every frame.
+        Camera cam = Camera.main;
+
+        if (cam != null)
+            playerCamera = cam.transform;
+
+        // Get the renderer once.
+        propRenderer = GetComponent<Renderer>();
+
+        properties = new MaterialPropertyBlock();
+    }
 
     void Update()
     {
-        // Find the camera
-        GameObject cam = GameObject.FindWithTag("MainCamera");
-        if (cam == null) return;
+        if (playerCamera == null || propRenderer == null) // Null Reference (Thanks Mohawk!)
+            return;
 
-        // Get this prop's renderer
-        Renderer rend = GetComponent<Renderer>();
-        if (rend == null) return;
+        float distance = Vector3.Distance(transform.position, playerCamera.position);
 
-        // How far away is the camera?
-        float distance = Vector3.Distance(transform.position, cam.transform.position);
+        bool closeToPlayer = distance < highlightRange;
 
-        // Change the colour depending on distance
-        rend.material.color = distance < highlightRange ? nearColour : farColour;
+        // Only change the colour when needed.
+        if (closeToPlayer != highlighted)
+        {
+            highlighted = closeToPlayer;
 
-        // Update the description
-        status = "Prop " + name + " is " + distance.ToString("F1") + " m from the camera";
+            Color newColour = highlighted ? nearColour : farColour;
+
+            properties.Clear();
+            properties.SetColor("_BaseColor", newColour);
+            properties.SetColor("_Color", newColour);
+
+            for (int i = 0; i < propRenderer.sharedMaterials.Length; i++)
+            {
+                propRenderer.SetPropertyBlock(properties, i);
+            }
+        }
     }
 }

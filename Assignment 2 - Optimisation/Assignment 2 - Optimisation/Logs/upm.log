@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [2026-12-17T16:43:26.610Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.9f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 39212 --ipc-path Unity-Upm-39212 -l 2 --log-file 'C:\\Users\\Ryan\\Projects\\GameOptimizeRLNewMain\\GameOptimisation\\Assignment 2 - Optimisation\\Assignment 2 - Optimisation/Logs/upm.log'
 [2026-12-17T16:43:26.636Z][INFO] IPC server started (IPC path=Unity-Upm-39212).
 [2026-12-17T16:43:26.636Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-39212.
@@ -73,3 +74,35 @@ params: {}
 [2026-12-17T17:12:03.580Z][INFO] config:project:get-registries <-- Request received
 params: {}
 [2026-12-17T17:12:03.583Z][INFO] config:project:get-registries --> 200 (3 ms)
+=======
+[2026-12-17T17:23:22.037Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.9f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 6512 --ipc-path Unity-Upm-6512 -l 2 --log-file 'C:\\Users\\RyanDuffy-STUDENT.AzureAD\\Desktop\\newmain\\GameOptimisation\\Assignment 2 - Optimisation\\Assignment 2 - Optimisation/Logs/upm.log'
+[2026-12-17T17:23:22.078Z][INFO] IPC server started (IPC path=Unity-Upm-6512).
+[2026-12-17T17:23:22.078Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-6512.
+[2026-12-17T17:23:25.503Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:25.617Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:25.633Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-17T17:23:25.652Z][INFO] config:project:get-registries --> 200 (19 ms)
+[2026-12-17T17:23:25.805Z][INFO] project:list-packages --> 200 (302 ms)
+[2026-12-17T17:23:25.937Z][INFO] project:list-packages --> 200 (320 ms)
+[2026-12-17T17:23:29.448Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:29.477Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:29.698Z][INFO] project:list-packages --> 200 (250 ms)
+[2026-12-17T17:23:29.726Z][INFO] project:list-packages --> 200 (249 ms)
+[2026-12-17T17:23:32.112Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:32.259Z][INFO] project:list-packages --> 200 (148 ms)
+[2026-12-17T17:23:32.379Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-17T17:23:32.383Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-12-17T17:23:36.957Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:37.118Z][INFO] project:list-packages --> 200 (161 ms)
+[2026-12-17T17:23:40.249Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-17T17:23:41.313Z][INFO] project:list-packages --> 200 (1064 ms)
+>>>>>>> ryanbutnewmain

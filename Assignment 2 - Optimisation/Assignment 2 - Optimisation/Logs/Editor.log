@@ -1,22 +1,36 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
+<<<<<<< HEAD
 [Licensing::IpcConnector] Successfully connected to: "LicenseClient-Ryan" at "2026-12-17T17:33:57.3088566Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 64734 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
 Date: 2026-12-17T17:33:57Z
+=======
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT" at "2026-12-17T17:23:20.9980863Z"
+OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 32501 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T17:23:20Z
+>>>>>>> ryanbutnewmain
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
 -projectpath
+<<<<<<< HEAD
 C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
+=======
+C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
+>>>>>>> ryanbutnewmain
 -acceptSoftwareTermsForThisRunOnly
 -useHub
 -hubIPC
 -cloudEnvironment
 production
 -licensingIpc
+<<<<<<< HEAD
 LicenseClient-Ryan
 -hubSessionId
 62b89958-2c2c-40cf-b1a7-e05fb22732ea
@@ -24,6 +38,15 @@ LicenseClient-Ryan
 I1tW_8olQ1MwGl0WWxm67ixbhnwOa6yZaLhmOBxNM5o005f
 Successfully changed project path to: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
 C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+=======
+LicenseClient-RyanDuffy-STUDENT
+-hubSessionId
+54142264-0b21-4cf5-bb95-524b6c8d84ca
+-accessToken
+i81mijSX6heW4lhK2ceA6p5zgIEC2e8rgfrxcXehpbk005f
+Successfully changed project path to: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
+C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+>>>>>>> ryanbutnewmain
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -61,6 +84,7 @@ C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Opt
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+<<<<<<< HEAD
 Player connection [18904]  Target information:
 
 Player connection [18904]  * "[IP] 192.168.1.14 [Port] 55504 [Flags] 2 [Guid] 2303623748 [EditorId] 2303623748 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-I8BJ49S) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
@@ -71,10 +95,29 @@ Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 [Package Manager] Connected to IPC stream "Upm-36200" after 0.2 seconds.
+=======
+Player connection [8876]  Target information:
+
+Player connection [8876]  * "[IP] 172.16.15.57 [Port] 55504 [Flags] 2 [Guid] 723006087 [EditorId] 723006087 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8876]  * "[IP] 192.168.53.1 [Port] 55504 [Flags] 2 [Guid] 723006087 [EditorId] 723006087 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8876]  * "[IP] 192.168.145.1 [Port] 55504 [Flags] 2 [Guid] 723006087 [EditorId] 723006087 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8876]  * "[IP] 169.254.0.75 [Port] 55504 [Flags] 2 [Guid] 723006087 [EditorId] 723006087 [Version] 1048832 [Id] WindowsEditor(7,S-74CN8K3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8876] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8876] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-6512" after 0.3 seconds.
+>>>>>>> ryanbutnewmain
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.3'.
+<<<<<<< HEAD
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Ryan"
 [Licensing::IpcConnector] LicenseClient-Ryan channel disconnected successfully.
 [Licensing::IpcConnector] Channel LicenseClient-Ryan-6000.5.9 doesn't exist
@@ -98,13 +141,43 @@ Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Ryan-6000.5.9, pr
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 5774069906600-UnityPersXXXX
+=======
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-RyanDuffy-STUDENT"
+[Licensing::IpcConnector] LicenseClient-RyanDuffy-STUDENT channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-RyanDuffy-STUDENT-6000.5.9 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 21292)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-RyanDuffy-STUDENT-6000.5.9, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT-6000.5.9" at "2026-12-17T17:23:23.0604992Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21292, path: "C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              bfa2885ddf654771afda9137b9e670ff
+  Correlation Id:          6eb3e938276f33a16d288356ffee7c6b
+  External correlation Id: 7216353792461379036
+  Machine Id:              BykjOi8y5ZzFa4X2BSovj5LFen0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-RyanDuffy-STUDENT-6000.5.9" (connect: 0.37s, validation: 0.30s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-RyanDuffy-STUDENT-6000.5.9-notifications" at "2026-12-17T17:23:23.3693854Z"
+[Licensing::Module] Connected to LicensingClient (PId: 21292, launch time: 0.02, total connection time: 0.68s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token i81mijSX6h...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5773706238351-UnityPersXXXX
+>>>>>>> ryanbutnewmain
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
+<<<<<<< HEAD
 [Licensing::Module] Licensing Background thread has ended after 0.97s
 [Licensing::Module] Licensing is initialized (took 0.65s).
+=======
+[Licensing::Module] Licensing Background thread has ended after 2.43s
+[Licensing::Module] Licensing is initialized (took 1.34s).
+>>>>>>> ryanbutnewmain
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -113,8 +186,10 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 1 unused hashed content files
 Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
+<<<<<<< HEAD
 [Subsystems] Discovering subsystems at path C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
 [D3D12 Device Filter] Vendor Name: NVIDIA
 [D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 SUPER
@@ -122,33 +197,71 @@ Initialize engine version: 6000.5.9f1 (b57deb96f08d)
 [D3D12 Device Filter] Feature Level: 12.2
 [D3D12 Device Filter] Graphics Memory: 11997 MB
 [D3D12 Device Filter] Processor Count: 24
+=======
+[Subsystems] Discovering subsystems at path C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA Quadro P1000
+[D3D12 Device Filter] Driver Version: 32.0.15.8278
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 4004 MB
+[D3D12 Device Filter] Processor Count: 16
+>>>>>>> ryanbutnewmain
 [D3D12 Device Filter] Device Type: Discrete
 GfxDevice: creating device client; kGfxThreadingModeSplitJobs
 d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
+<<<<<<< HEAD
     Version:         Direct3D 12 [level 12.2]
     Renderer:        NVIDIA GeForce RTX 4070 SUPER (ID=0x2783)
     Vendor:          NVIDIA
     VRAM:            11997 MB
     App VRAM Budget: 11229 MB
     Driver:          32.0.16.2124
+=======
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA Quadro P1000 (ID=0x1cb1)
+    Vendor:          NVIDIA
+    VRAM:            4004 MB
+    App VRAM Budget: 3403 MB
+    Driver:          32.0.15.8278
+>>>>>>> ryanbutnewmain
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
+<<<<<<< HEAD
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56200
+=======
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56512
+>>>>>>> ryanbutnewmain
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+<<<<<<< HEAD
 Registered in 0.001940 seconds.
+=======
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.011270 seconds.
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+>>>>>>> ryanbutnewmain
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
+<<<<<<< HEAD
 - Finished resetting the current domain, in  0.387 seconds
 Domain Reload Profiling: 760ms
 	BeginReloadAssembly (101ms)
@@ -166,10 +279,31 @@ Domain Reload Profiling: 760ms
 			BeforeProcessingInitializeOnLoad (66ms)
 			ProcessInitializeOnLoadAttributes (70ms)
 			ProcessInitializeOnLoadMethodAttributes (191ms)
+=======
+- Finished resetting the current domain, in  0.988 seconds
+Domain Reload Profiling: 1625ms
+	BeginReloadAssembly (156ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (356ms)
+		LoadAssemblies (144ms)
+		AnalyzeDomain (260ms)
+			TypeCache.Refresh (259ms)
+				TypeCache.ScanAssembly (242ms)
+	FinalizeReload (989ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (97ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (113ms)
+			ProcessInitializeOnLoadMethodAttributes (598ms)
+>>>>>>> ryanbutnewmain
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
 [Licensing::Client] Successfully resolved entitlement details
+<<<<<<< HEAD
 [Package Manager] Registered 57 packages:
   Packages from [https://packages.unity.com]:
     com.unity.ai.navigation@2.0.14 (location: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ai.navigation@134dd6a3b97b)
@@ -232,6 +366,71 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.mathematics@1.4.0 (location: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.mathematics@981956d94fb6)
 [Subsystems] No new subsystems found in resolved package list.
 [Package Manager] Done registering packages in 0.01 seconds
+=======
+[Package Manager] Registered 58 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.14 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ai.navigation@134dd6a3b97b)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.performance.profile-analyzer@1.4.2 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.performance.profile-analyzer@5491650411cd)
+    com.unity.timeline@1.8.12 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.timeline@8cd8509afae5)
+    com.unity.visualscripting@1.9.12 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.searcher@4.9.5 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.burst@1.8.30 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.multiplayer.center@b860850997d0)
+    com.unity.render-pipelines.universal@17.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.render-pipelines.universal@d7774c218bdf)
+    com.unity.test-framework@1.7.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.test-framework@1405238725ab)
+    com.unity.ugui@2.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ugui@1c4864518158)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.ext.nunit@44f7d31723bd)
+    com.unity.render-pipelines.core@17.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.render-pipelines.core@a4c9a9793789)
+    com.unity.shadergraph@17.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.shadergraph@8d7376ec43ee)
+    com.unity.render-pipelines.universal-config@17.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.render-pipelines.universal-config@fdda01c80fe3)
+    com.unity.collections@6.5.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.collections@ec2c217e4cb2)
+    com.unity.mathematics@1.4.0 (location: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.mathematics@981956d94fb6)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+>>>>>>> ryanbutnewmain
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://localhost:80
 info: Microsoft.Hosting.Lifetime[0]
@@ -239,7 +438,11 @@ info: Microsoft.Hosting.Lifetime[0]
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
+<<<<<<< HEAD
       Content root path: C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
+=======
+      Content root path: C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation
+>>>>>>> ryanbutnewmain
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -247,9 +450,15 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+<<<<<<< HEAD
       Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 20.0425ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+=======
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 30.9895ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation
+>>>>>>> ryanbutnewmain
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -265,6 +474,7 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+<<<<<<< HEAD
       Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 40.6793ms
 ExitCode: 0 Duration: 0s297ms
 [737/936    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
@@ -272,6 +482,18 @@ ExitCode: 0 Duration: 0s297ms
 AssetDatabase: script compilation time: 0.604084s
 Begin MonoManager ReloadAssembly
 DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+=======
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 75.8782ms
+ExitCode: 0 Duration: 0s432ms
+[493/955    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[753/955    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.38 seconds), 2 items updated, 955 evaluated
+AssetDatabase: script compilation time: 0.962685s
+Total cache size 49332112
+Total cache size after purge 49332112, took 00:00:00.0635900
+Begin MonoManager ReloadAssembly
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+>>>>>>> ryanbutnewmain
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
   at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
   at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
@@ -281,10 +503,19 @@ DirectoryNotFoundException: Could not find a part of the path "C:\Users\Ryan\Pro
   at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00054] in <f61864b98d514a7796d400c6975fc870>:0 
   at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <f61864b98d514a7796d400c6975fc870>:0 
 
+<<<<<<< HEAD
 Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+=======
+Refreshing native plugins compatible for Editor in 3.25 ms, found 4 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+>>>>>>> ryanbutnewmain
 Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.15 ms, found 4 plugins.
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
+<<<<<<< HEAD
 - Finished resetting the current domain, in  2.418 seconds
 Domain Reload Profiling: 3139ms
 	BeginReloadAssembly (282ms)
@@ -309,6 +540,33 @@ Domain Reload Profiling: 3139ms
 		AwakeInstancesAfterBackupRestoration (25ms)
 Starting new worker id: 0 with log in C:/Users/Ryan/Projects/GameOptimizeRLNewMain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW0.log
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
+=======
+- Finished resetting the current domain, in  3.628 seconds
+Domain Reload Profiling: 4692ms
+	BeginReloadAssembly (290ms)
+		DisableScriptedObjects (36ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (648ms)
+		LoadAssemblies (281ms)
+		AnalyzeDomain (330ms)
+			TypeCache.Refresh (214ms)
+				TypeCache.ScanAssembly (199ms)
+			BuildScriptInfoCaches (106ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (3629ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (2782ms)
+			ProcessInitializeOnLoadMethodAttributes (225ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+Starting new worker id: 0 with log in C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW0.log
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader.
+>>>>>>> ryanbutnewmain
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
 UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
@@ -332,6 +590,7 @@ UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
 
+<<<<<<< HEAD
 Asset Pipeline Refresh (id=238543d75cacfd148b48caa36599273e): Total: 4.329 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
@@ -377,11 +636,59 @@ Asset Pipeline Refresh (id=238543d75cacfd148b48caa36599273e): Total: 4.329 secon
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
 Scanning for USB devices : 26.085ms
+=======
+Asset Pipeline Refresh (id=a916e7e621a882e46b932e65bcbb8c16): Total: 6.536 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4229 ms
+		Asset DB Callback time: managed=73 ms, native=28 ms
+		Scripting: domain reloads=1, domain reload time=1161 ms, compile time=965 ms, other=78 ms
+		Project Asset Count: scripts=1399, non-scripts=2784
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 31.804ms
+	ApplyChangesToAssetFolders: 0.752ms
+	Scan: 113.956ms
+	Collect global state as custom dependencies: 21.369ms
+	CategorizeScriptCompilationAssets: 59.702ms
+	ProcessAssetsWithTransientArtifactChanges: 94.059ms
+	CategorizeAssets: 51.791ms
+	CompileScripts: 964.580ms
+	ImportOutOfDateAssets: 3720.699ms (3649.967ms without children)
+		UnloadImportedAssets: 0.828ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.706ms
+		ImportSchedulerStart: 69.162ms
+	PostProcessAllAssets: 73.353ms
+		MonoPostProcessAllAssets: 73.288ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.699ms
+			SyncVS.PostprocessSyncProject 3.918ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.424ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.942ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.534ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.195ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.482ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.355ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.337ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.294ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.235ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.231ms
+	UnloadStreamsBegin: 3.396ms
+	PersistCurrentRevisions: 0.121ms
+	GenerateScriptTypeHashes: 1.836ms
+	GenerateScriptTypeSerializationHashes: 3.705ms
+	Untracked: 1391.584ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 4.841ms
+>>>>>>> ryanbutnewmain
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Assignment 2 - Optimisation
 Unloading 34 Unused Serialized files (Serialized files now loaded: 0)
+<<<<<<< HEAD
 Loaded scene 'Assets/Scenes/SampleScene.unity'
 	Deserialize:            129.165 ms
 	Integration:            371.452 ms
@@ -396,10 +703,27 @@ Total: 18.206600 ms (FindLiveObjects: 3.395600 ms CreateObjectMapping: 3.172400 
 Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout C:\Users\Ryan\Projects\GameOptimizeRLNewMain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/Ryan/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+=======
+Worker ready: AssetImportWorkerHW0 0
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            134.646 ms
+	Integration:            431.111 ms
+	Integration of assets:  4.784 ms
+	Thread Wait Time:       -0.009 ms
+	Total Operation Time:   570.532 ms
+Unloading 6729 unused Assets / (7.8 MB). Loaded Objects now: 35065.
+Memory consumption went from 488.1 MB to 480.3 MB.
+Total: 24.980700 ms (FindLiveObjects: 6.170300 ms CreateObjectMapping: 5.036100 ms MarkObjects: 8.251900 ms  DeleteObjects: 5.517300 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\RyanDuffy-STUDENT.AzureAD\Desktop\newmain\GameOptimisation\Assignment 2 - Optimisation\Assignment 2 - Optimisation\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/RyanDuffy-STUDENT.AzureAD/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+>>>>>>> ryanbutnewmain
 [MODES] ModeService[default].InitializeCurrentMode
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
+<<<<<<< HEAD
 [Project] Loading completed in 8.838 seconds
 	Project init time: 				7.218 seconds
 		Template init time: 		0.000 seconds
@@ -414,6 +738,21 @@ Using Windows.Gaming.Input
 ##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797528846139,"processId":36200,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
 Asset Pipeline Refresh (id=fafda75fc9ace894d81a36c3ee90645d): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader.
+=======
+[Project] Loading completed in 16.014 seconds
+	Project init time: 				12.223 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		1.600 seconds
+		Asset Database init time: 		0.353 seconds
+		Global illumination init time: 	0.004 seconds
+		Assemblies load time: 			1.686 seconds
+		Unity extensions init time: 	0.045 seconds
+		Asset Database refresh time: 	6.536 seconds
+	Scene opening time: 			3.614 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797528217001,"processId":6512,"projectLoad":16.0139845,"projectInit":12.2233573,"templateInit":0.0,"packageManagerInit":1.6003625,"assetDatabaseInit":0.3534314,"globalIlluminationInit":0.0035674,"assembliesLoad":1.6858769,"unityExtensionsInit":0.0454184,"assetDatabaseRefresh":6.5360102,"sceneOpening":3.614216}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797528217001,"processId":6512,"editorVersion":"6000.5.9f1 (b57deb96f08d)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+Host type is not matching any asset type at Path Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader.
+>>>>>>> ryanbutnewmain
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
 UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
@@ -454,7 +793,11 @@ UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
 
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.core@a4c9a9793789/Runtime/RenderPipeline/RenderPipelineGlobalSettingsUtils.cs Line: 138)
 
+<<<<<<< HEAD
 Reduced additional punctual light shadows resolution by 8 to make 132 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+=======
+Reduced additional punctual light shadows resolution by 8 to make 216 shadow maps fit in the 4096x4096 shadow atlas. To avoid this, increase shadow atlas size, decrease big shadow resolutions, or reduce the number of shadow maps active in the same frame
+>>>>>>> ryanbutnewmain
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
 UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
@@ -494,6 +837,7 @@ UnityEditor.GUIView:ProcessEvent (UnityEngine.EntityId,intptr,bool&)
 
 (Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@d7774c218bdf/Runtime/Passes/AdditionalLightsShadowCasterPass.cs Line: 417)
 
+<<<<<<< HEAD
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
 Request Asset Garbage Collect because used heap size increased from 471.2 MB to 1.03 GB, exceeding the threshold of 256.0 MB.
@@ -552,3 +896,39 @@ Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
 ##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797529363605,"processId":36200,"allocatedMemory":52980082,"memoryLabels":[{"Default":222094},{"Permanent":15516},{"NewDelete":66077},{"Thread":4245368},{"Manager":824936},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":875650},{"Material":24},{"GfxDevice":65432},{"GfxThread":120576},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":119920},{"Input":45280},{"JobScheduler":256},{"TextLib":31702},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1520868},{"BaseObject":1621960},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":129411},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10076},{"StaticString":3808},{"Utility":2675058},{"Curl":1436},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14869},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7208},{"WebRequest":11681},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33048284},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":1118664},{"CoreStats":13688},{"Identifiers":6768},{"Gui":271576},{"EditorUtility":343150},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5049100},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36298},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":210},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3478},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+=======
+Asset Pipeline Refresh (id=b787674b8646201428a4a9942a14451e): Total: 0.114 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Request Asset Garbage Collect because used heap size increased from 480.6 MB to 1.01 GB, exceeding the threshold of 256.0 MB.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Created GICache directory at C:/Users/RyanDuffy-STUDENT.AzureAD/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.019s, timestamps: [17.992 - 18.011]
+Unloading 60 unused Assets / (17.2 MB). Loaded Objects now: 36207.
+Memory consumption went from 1.01 GB to 0.99 GB.
+Total: 26.174400 ms (FindLiveObjects: 3.542600 ms CreateObjectMapping: 2.789000 ms MarkObjects: 14.691500 ms  DeleteObjects: 5.150200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "i81mijSX"... (expires: 2026-12-17T18:55:16Z)
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 403 (403).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/5d5d65c1-c81c-472d-bb66-aeba4b8d1a39", HTTP error code 403
+.[Licensing::Client] Successfully resolved entitlement details
+Android Extension - Scanning For ADB Devices 2417 ms
+Android Extension - Scanning For ADB Devices 409 ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 411 ms
+Android Extension - Scanning For ADB Devices 439 ms
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=2b2176d54bf88924296a556b262db781): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=85ecf8413e1ce3b4d87ed037a5d9ffe2): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Starting new worker id: 1 with log in C:/Users/RyanDuffy-STUDENT.AzureAD/Desktop/newmain/GameOptimisation/Assignment 2 - Optimisation/Assignment 2 - Optimisation/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3cda8e3b3938d4f53875a41d457e30d7') in 0.267568 seconds
+Worker ready: AssetImportWorkerHW1 1
+Asset Pipeline Refresh (id=975ad4339f1a9e24299ccf05be1ddc9b): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=f9c2cd5773c20b847851cc0a6eb87f69): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=44f439a2856fca843be6b7fa09de9b32): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+TrimDiskCacheJob: Current cache size 0mb
+AcceleratorClientConnectionCallback - disconnected - :0
+Asset Pipeline Refresh (id=5c074414668c4d54faca0a8cf458bfa7): Total: 0.009 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+>>>>>>> ryanbutnewmain

@@ -1,35 +1,87 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Rendering.Universal;
 
-// A mini-map: a second camera looking straight down from above the player,
-// drawn into a texture that can be shown in a corner of the screen.
-// Put this on the Main Camera. "Minimap Image" is optional (a UI RawImage).
 public class MinimapCamera : MonoBehaviour
 {
-    public RawImage minimapImage;           // where to show the map (optional)
-    public int resolution = 2048;           // size of the map texture in pixels
-    public float height = 120f;             // how high above the player the map camera sits
+    public RawImage minimapImage;
+    public int resolution = 128; 
+    public float height = 120f;
+    public float viewSize = 40f;             // half the world height shown on the map
+    public LayerMask cullingMask = ~0;       // set this to only the layers the map needs
+    public float updateInterval = 0.05f;     // 0 = render every frame
+    public int rendererIndex = -1;           // optional: index of a lightweight URP renderer
 
     Camera mapCamera;
+    RenderTexture texture;
+    Transform camTransform;
+    float nextRender;
+    float texel;
 
     void Start()
     {
-        // Make the texture the map is drawn into
-        RenderTexture texture = new RenderTexture(resolution, resolution, 24);
+        texture = new RenderTexture(resolution, resolution, 16, RenderTextureFormat.ARGB32)
+        {
+            antiAliasing = 1,
+            useMipMap = false,
+            filterMode = FilterMode.Bilinear
+        };
+        texture.Create();
 
-        // Make a second camera looking straight down
-        GameObject go = new GameObject("Minimap Camera");
+        var go = new GameObject("Minimap Camera");
+        camTransform = go.transform;
+        camTransform.rotation = Quaternion.Euler(90f, 0f, 0f);
+
         mapCamera = go.AddComponent<Camera>();
+        mapCamera.orthographic = true;
+        mapCamera.orthographicSize = viewSize;
+        mapCamera.nearClipPlane = 0.3f;
+        mapCamera.farClipPlane = height + 50f;
+        mapCamera.cullingMask = cullingMask;
+        mapCamera.clearFlags = CameraClearFlags.SolidColor;
+        mapCamera.backgroundColor = Color.black;
+        mapCamera.allowHDR = false;
+        mapCamera.allowMSAA = false;
         mapCamera.targetTexture = texture;
-        mapCamera.farClipPlane = 10000f;
-        go.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
+
+        var data = mapCamera.GetUniversalAdditionalCameraData();
+        data.renderShadows = false;
+        data.renderPostProcessing = false;
+        data.requiresDepthTexture = false;
+        data.requiresColorTexture = false;
+        data.antialiasing = AntialiasingMode.None;
+        if (rendererIndex >= 0) data.SetRenderer(rendererIndex);
+
+        // We trigger renders manually so we can throttle them
+        mapCamera.enabled = false;
+
+        texel = (viewSize * 2f) / resolution;
 
         if (minimapImage != null) minimapImage.texture = texture;
     }
 
     void LateUpdate()
     {
-        // Keep the map camera above the player
-        mapCamera.transform.position = transform.position + Vector3.up * height;
+        if (Time.unscaledTime < nextRender) return;
+        nextRender = Time.unscaledTime + updateInterval;
+
+        // Snap to texel size so the map doesn't shimmer while moving
+        Vector3 p = transform.position;
+        p.x = Mathf.Round(p.x / texel) * texel;
+        p.z = Mathf.Round(p.z / texel) * texel;
+        p.y += height;
+        camTransform.position = p;
+
+        mapCamera.Render();
+    }
+
+    void OnDestroy()
+    {
+        if (camTransform != null) Destroy(camTransform.gameObject);
+        if (texture != null)
+        {
+            texture.Release();
+            Destroy(texture);
+        }
     }
 }

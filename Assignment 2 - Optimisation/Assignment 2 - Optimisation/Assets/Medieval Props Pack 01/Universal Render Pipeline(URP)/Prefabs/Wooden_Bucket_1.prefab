@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 619782348595433278}
   - component: {fileID: -7804840976333916000}
   - component: {fileID: 8612914957350925447}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bucket_Iron_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   - component: {fileID: -1961264774627557363}
   - component: {fileID: 6669740842435282223}
   - component: {fileID: -7377836839539623143}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bucket_Handle_Iron_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -191,7 +191,7 @@ GameObject:
   - component: {fileID: -6917000253987836194}
   - component: {fileID: 72749494502603063}
   - component: {fileID: -3847425519922765015}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bucket_Wood_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -280,7 +280,7 @@ GameObject:
   m_Component:
   - component: {fileID: -8679921383154817045}
   - component: {fileID: 7388022957611502791}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Wooden_Bucket_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -339,7 +339,7 @@ GameObject:
   - component: {fileID: -2794727719305542374}
   - component: {fileID: 3416497982716285713}
   - component: {fileID: 8979847183231512033}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bucket_Handle_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}

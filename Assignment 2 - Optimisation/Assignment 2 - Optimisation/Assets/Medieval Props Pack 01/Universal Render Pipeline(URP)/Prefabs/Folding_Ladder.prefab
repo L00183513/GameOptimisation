@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6886476965581061269}
   - component: {fileID: -3548102931871567813}
   - component: {fileID: -2219080764059552492}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ladder_Metal_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   - component: {fileID: 6162272247126580650}
   - component: {fileID: -746944139872368838}
   - component: {fileID: 5367448823865001429}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ladder_Wood_low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -190,7 +190,7 @@ GameObject:
   m_Component:
   - component: {fileID: -8679921383154817045}
   - component: {fileID: 8838109342219632630}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Folding_Ladder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
